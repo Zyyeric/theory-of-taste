@@ -1,0 +1,18 @@
+[
+  {
+    "entity_id": 920,
+    "category": "cerealcrop-cereal",
+    "category_readable": "Cereal",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Flour",
+    "entity_alias_synonyms": "",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Flour",
+    "natural_source_name": "",
+    "natural_source_url": "",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Flour"
+    ]
+  }
+]

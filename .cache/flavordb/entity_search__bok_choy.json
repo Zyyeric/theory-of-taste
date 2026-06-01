@@ -1,0 +1,18 @@
+[
+  {
+    "entity_id": 476,
+    "category": "vegetable-cabbage",
+    "category_readable": "Cabbage",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Pak choy",
+    "entity_alias_synonyms": "Bok choy",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Pak_choy",
+    "natural_source_name": "Brassica rapa",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Brassica_rapa",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Bok choy"
+    ]
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "entity_id": 364,
+    "category": "vegetable-fruit",
+    "category_readable": "Vegetable Fruit",
+    "entity_alias": "tomato",
+    "entity_alias_basket": "tomato, tomato-juice, tomato-paste, tomato-puree",
+    "entity_alias_readable": "Tomato",
+    "entity_alias_synonyms": "Tomato",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Tomato",
+    "natural_source_name": "Solanum",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Solanum",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Tomato"
+    ]
+  },
+  {
+    "entity_id": 446,
+    "category": "fruit-berry",
+    "category_readable": "Berry",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Cherry tomato",
+    "entity_alias_synonyms": "Cherry tomato",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Cherry_tomato",
+    "natural_source_name": "Solanum",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Solanum",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Cherry tomato"
+    ]
+  },
+  {
+    "entity_id": 660,
+    "category": "fruit-berry",
+    "category_readable": "Berry",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Mexican groundcherry",
+    "entity_alias_synonyms": "Tomatillo, Mexican husk tomato",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Mexican_Groundcherry",
+    "natural_source_name": "Physalis",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Physalis",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Mexican husk tomato"
+    ]
+  }
+]

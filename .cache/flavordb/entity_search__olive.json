@@ -1,0 +1,18 @@
+[
+  {
+    "entity_id": 307,
+    "category": "plant",
+    "category_readable": "Plant",
+    "entity_alias": "olive",
+    "entity_alias_basket": "olive, olive-oil",
+    "entity_alias_readable": "Olive",
+    "entity_alias_synonyms": "Olive",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Olive",
+    "natural_source_name": "Olea",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Olea",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Olive"
+    ]
+  }
+]

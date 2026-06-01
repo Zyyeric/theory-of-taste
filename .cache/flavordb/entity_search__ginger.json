@@ -1,0 +1,34 @@
+[
+  {
+    "entity_id": 301,
+    "category": "plant",
+    "category_readable": "Plant",
+    "entity_alias": "alpinia",
+    "entity_alias_basket": "alpinia",
+    "entity_alias_readable": "Alpinia",
+    "entity_alias_synonyms": "Alpinia, Ginger Lilly",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Alpinia",
+    "natural_source_name": "Alpinia",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Alpinia",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Ginger Lilly"
+    ]
+  },
+  {
+    "entity_id": 333,
+    "category": "spice",
+    "category_readable": "Spice",
+    "entity_alias": "ginger",
+    "entity_alias_basket": "ginger, ginger-thai",
+    "entity_alias_readable": "Ginger",
+    "entity_alias_synonyms": "Ginger",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Ginger",
+    "natural_source_name": "Zingiber",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Zingiber",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Ginger"
+    ]
+  }
+]

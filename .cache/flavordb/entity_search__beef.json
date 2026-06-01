@@ -1,0 +1,51 @@
+[
+  {
+    "entity_id": 270,
+    "category": "meat",
+    "category_readable": "Meat",
+    "entity_alias": "beef",
+    "entity_alias_basket": "beef, beef-canned, beef-extract, beef-liver, beef-fat",
+    "entity_alias_readable": "Beef",
+    "entity_alias_synonyms": "Beef",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Beef",
+    "natural_source_name": "Cattle",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Cattle",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Beef"
+    ]
+  },
+  {
+    "entity_id": 271,
+    "category": "meat",
+    "category_readable": "Meat",
+    "entity_alias": "beef-processed",
+    "entity_alias_basket": "beef, beef-boiled, beef-broth, beef-cooked, beef-fried, beef-grilled, beef-heated, beef-roasted, beef-tallow",
+    "entity_alias_readable": "Beef Processed",
+    "entity_alias_synonyms": "Processed Beef",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Beef",
+    "natural_source_name": "Cattle",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Cattle",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Processed Beef",
+      "Beef Processed"
+    ]
+  },
+  {
+    "entity_id": 691,
+    "category": "meat",
+    "category_readable": "Meat",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Beefalo",
+    "entity_alias_synonyms": " Cattalo, American hybrid",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Beefalo",
+    "natural_source_name": "Cattle",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Cattle",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Beefalo"
+    ]
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "entity_id": 250,
+    "category": "herb",
+    "category_readable": "Herb",
+    "entity_alias": "basil",
+    "entity_alias_basket": "basil, basil-oil",
+    "entity_alias_readable": "Basil",
+    "entity_alias_synonyms": "Great Basil",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Basil",
+    "natural_source_name": "Ocimum",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Ocimum",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Basil",
+      "Great Basil"
+    ]
+  }
+]

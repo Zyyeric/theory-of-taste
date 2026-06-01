@@ -1,0 +1,165 @@
+[
+  {
+    "entity_id": 60,
+    "category": "dairy",
+    "category_readable": "Dairy",
+    "entity_alias": "butter",
+    "entity_alias_basket": "butter, butter-coldstored, butter-heated",
+    "entity_alias_readable": "Butter",
+    "entity_alias_synonyms": "Butter, Ghee",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Butter",
+    "natural_source_name": "Cattle",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Cattle",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Butter"
+    ]
+  },
+  {
+    "entity_id": 61,
+    "category": "dairy",
+    "category_readable": "Dairy",
+    "entity_alias": "buttermilk",
+    "entity_alias_basket": "buttermilk",
+    "entity_alias_readable": "Buttermilk",
+    "entity_alias_synonyms": "Buttermilk",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Buttermilk",
+    "natural_source_name": "Cattle",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Cattle",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Buttermilk"
+    ]
+  },
+  {
+    "entity_id": 285,
+    "category": "nutseed-legume",
+    "category_readable": "Legume",
+    "entity_alias": "beans-limabeans",
+    "entity_alias_basket": "beans, beans-heated, beans-limabeans",
+    "entity_alias_readable": "Lima Beans",
+    "entity_alias_synonyms": "Lima Bean, Butter Bean, Sieva Bean",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Phaseolus_lunatus",
+    "natural_source_name": "Phaseolus Lunatus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Phaseolus_lunatus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Butter Bean"
+    ]
+  },
+  {
+    "entity_id": 318,
+    "category": "plantderivative",
+    "category_readable": "Plant Derivative",
+    "entity_alias": "peanut",
+    "entity_alias_basket": "peanut-peanutbutter",
+    "entity_alias_readable": "Peanut Butter",
+    "entity_alias_synonyms": "Peanut Butter",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Peanut_butter",
+    "natural_source_name": "Arachis",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Arachis",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Peanut Butter"
+    ]
+  },
+  {
+    "entity_id": 523,
+    "category": "plant",
+    "category_readable": "Plant",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Giant butterbur",
+    "entity_alias_synonyms": "Butterbur, Great butterbur, Sweet coltsfoot",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Petasites_japonicus",
+    "natural_source_name": "Petasites",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Petasites",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Great butterbur",
+      "Butterbur",
+      "Giant butterbur"
+    ]
+  },
+  {
+    "entity_id": 524,
+    "category": "fishseafood-fish",
+    "category_readable": "Fish",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "American butterfish",
+    "entity_alias_synonyms": "American butterfish",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/American_butterfish",
+    "natural_source_name": "Peprilus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Peprilus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "American butterfish"
+    ]
+  },
+  {
+    "entity_id": 525,
+    "category": "nutseed-nut",
+    "category_readable": "Nut",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Butternut",
+    "entity_alias_synonyms": "White walnut",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Juglans_cinerea",
+    "natural_source_name": "Juglans",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Juglans",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Butternut"
+    ]
+  },
+  {
+    "entity_id": 526,
+    "category": "fruit",
+    "category_readable": "Fruit",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Butternut squash",
+    "entity_alias_synonyms": "Butternut pumpkin, Gramma",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Butternut_squash",
+    "natural_source_name": "Cucurbita",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Cucurbita",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Butternut squash",
+      "Butternut pumpkin"
+    ]
+  },
+  {
+    "entity_id": 625,
+    "category": "fishseafood-fish",
+    "category_readable": "Fish",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Sablefish",
+    "entity_alias_synonyms": "Sable, Butterfish, Black cod, Blue cod, Bluefish, Candlefish, Coal cod, Coalfish, Beshow, Skilfish) ",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Sablefish",
+    "natural_source_name": "Anoplopomatidae",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Anoplopomatidae",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Butterfish"
+    ]
+  },
+  {
+    "entity_id": 814,
+    "category": "plantderivative",
+    "category_readable": "Plant Derivative",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Cocoa butter",
+    "entity_alias_synonyms": "",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Cocoa_butter",
+    "natural_source_name": "Theobroma",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Theobroma",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Cocoa butter"
+    ]
+  }
+]

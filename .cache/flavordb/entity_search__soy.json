@@ -1,0 +1,101 @@
+[
+  {
+    "entity_id": 289,
+    "category": "nutseed-legume",
+    "category_readable": "Legume",
+    "entity_alias": "soybean",
+    "entity_alias_basket": "soybean, soybean-douchi, soybean-heated, soybean-products",
+    "entity_alias_readable": "Soybean",
+    "entity_alias_synonyms": "Soya bean ",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Soybean",
+    "natural_source_name": "Glycine",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Glycine_(plant)",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Soya bean ",
+      "Soybean"
+    ]
+  },
+  {
+    "entity_id": 290,
+    "category": "nutseed-legume",
+    "category_readable": "Legume",
+    "entity_alias": "soybean-oil",
+    "entity_alias_basket": "soybean-oil",
+    "entity_alias_readable": "Soybean Oil",
+    "entity_alias_synonyms": "Soya bean Oil",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Soybean",
+    "natural_source_name": "Glycine",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Glycine_(plant)",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Soybean Oil",
+      "Soya bean Oil"
+    ]
+  },
+  {
+    "entity_id": 291,
+    "category": "plantderivative",
+    "category_readable": "Plant Derivative",
+    "entity_alias": "soybean-sauce",
+    "entity_alias_basket": "soybean-sauce",
+    "entity_alias_readable": "Soybean Sauce",
+    "entity_alias_synonyms": "Soya sauce",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Soy_sauce",
+    "natural_source_name": "Glycine",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Glycine_(plant)",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Soya sauce",
+      "Soybean Sauce"
+    ]
+  },
+  {
+    "entity_id": 861,
+    "category": "beverage",
+    "category_readable": "Beverage",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Soy milk",
+    "entity_alias_synonyms": "",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Soy_milk",
+    "natural_source_name": "Glycine",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Glycine_(plant)",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Soy milk"
+    ]
+  },
+  {
+    "entity_id": 890,
+    "category": "plantderivative",
+    "category_readable": "Plant Derivative",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Soy yogurt",
+    "entity_alias_synonyms": "",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Soy_yogurt",
+    "natural_source_name": "Glycine",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Glycine_(plant)",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Soy yogurt"
+    ]
+  },
+  {
+    "entity_id": 906,
+    "category": "dish",
+    "category_readable": "Dish",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Soy cream",
+    "entity_alias_synonyms": "",
+    "entity_alias_url": "",
+    "natural_source_name": "",
+    "natural_source_url": "",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Soy cream"
+    ]
+  }
+]

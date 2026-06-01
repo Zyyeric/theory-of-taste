@@ -1,0 +1,18 @@
+[
+  {
+    "entity_id": 833,
+    "category": "dish",
+    "category_readable": "Dish",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Chili",
+    "entity_alias_synonyms": "",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Chili_con_carne",
+    "natural_source_name": "",
+    "natural_source_url": "",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Chili"
+    ]
+  }
+]

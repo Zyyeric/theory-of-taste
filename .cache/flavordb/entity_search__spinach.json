@@ -1,0 +1,108 @@
+[
+  {
+    "entity_id": 396,
+    "category": "vegetable",
+    "category_readable": "Vegetable",
+    "entity_alias": "spinach",
+    "entity_alias_basket": "spinach",
+    "entity_alias_readable": "Spinach",
+    "entity_alias_synonyms": "Palak",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Spinach",
+    "natural_source_name": "Spinacia",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Spinacia",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Spinach"
+    ]
+  },
+  {
+    "entity_id": 427,
+    "category": "vegetable-cabbage",
+    "category_readable": "Cabbage",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Swamp cabbage",
+    "entity_alias_synonyms": "Water spinach, River spinach, Water morning glory, Water convolvulus",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Ipomoea_aquatica",
+    "natural_source_name": "Ipomoea",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Ipomoea",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Water spinach",
+      "River spinach"
+    ]
+  },
+  {
+    "entity_id": 443,
+    "category": "herb",
+    "category_readable": "Herb",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Sorrel",
+    "entity_alias_synonyms": "Common sorrel, Garden sorrel,  Spinach dock, Narrow-leaved dock",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Sorrel",
+    "natural_source_name": "Rumex",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Rumex",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      " Spinach dock"
+    ]
+  },
+  {
+    "entity_id": 475,
+    "category": "vegetable-cabbage",
+    "category_readable": "Cabbage",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Komatsuna",
+    "entity_alias_synonyms": "Japanese mustard spinach, Mustard Spinach",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Komatsuna",
+    "natural_source_name": "Brassica rapa",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Brassica_rapa",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Mustard Spinach",
+      "Japanese mustard spinach"
+    ]
+  },
+  {
+    "entity_id": 583,
+    "category": "vegetable",
+    "category_readable": "Vegetable",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Malabar spinach",
+    "entity_alias_synonyms": "Vine spinach, Red vine spinach, Climbing spinach, Creeping spinach, Buffalo spinach, Ceylon spinach",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Basella_alba",
+    "natural_source_name": "Basella",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Basella",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Creeping spinach",
+      "Vine spinach",
+      "Malabar spinach",
+      "Climbing spinach",
+      "Ceylon spinach",
+      "Red vine spinach",
+      "Buffalo spinach"
+    ]
+  },
+  {
+    "entity_id": 594,
+    "category": "vegetable",
+    "category_readable": "Vegetable",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "New Zealand spinach",
+    "entity_alias_synonyms": "Botany Bay spinach, Cook's cabbage, k\u014dkihi, Sea spinach, Tetragon, Warrigal greens and Warrigal cabbage",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Tetragonia_tetragonioides",
+    "natural_source_name": "Tetragonia",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Tetragonia",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "New Zealand spinach",
+      "Botany Bay spinach",
+      "Sea spinach"
+    ]
+  }
+]

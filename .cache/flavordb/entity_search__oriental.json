@@ -1,0 +1,18 @@
+[
+  {
+    "entity_id": 697,
+    "category": "cerealcrop-cereal",
+    "category_readable": "Cereal",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Oriental wheat",
+    "entity_alias_synonyms": "Oriental wheat, kamut",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Khorasan_wheat",
+    "natural_source_name": "Wheat",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Wheat",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Oriental wheat"
+    ]
+  }
+]

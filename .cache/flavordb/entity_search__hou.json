@@ -1,0 +1,35 @@
+[
+  {
+    "entity_id": 132,
+    "category": "essentialoil",
+    "category_readable": "Essential Oil",
+    "entity_alias": "yarrow",
+    "entity_alias_basket": "yarrow",
+    "entity_alias_readable": "Yarrow",
+    "entity_alias_synonyms": "Plumajillo gordaldo, Nosebleed plant, Old man's pepper, Devil's nettle, Sanguinary, Milfoil, Soldier's woundwort, Thousand-leaf, Thousand-seal",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Achillea_millefolium",
+    "natural_source_name": "Achillea",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Achillea",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Thousand-seal",
+      "Thousand-leaf"
+    ]
+  },
+  {
+    "entity_id": 390,
+    "category": "essentialoil",
+    "category_readable": "Essential Oil",
+    "entity_alias": "kenaf",
+    "entity_alias_basket": "kenaf",
+    "entity_alias_readable": "Kenaf",
+    "entity_alias_synonyms": "Deccan Hemp, Java Jute, Shougri, Ambaadi, Palungu, Kanaf, Ambari, Kudrum, Mesta, Gongura, Bimli",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Kenaf",
+    "natural_source_name": "Hibiscus cannabinus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Hibiscus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Shougri"
+    ]
+  }
+]

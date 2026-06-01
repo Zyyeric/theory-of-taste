@@ -1,0 +1,34 @@
+[
+  {
+    "entity_id": 272,
+    "category": "meat",
+    "category_readable": "Meat",
+    "entity_alias": "chicken",
+    "entity_alias_basket": "chicken, chicken-boiled, chicken-broth, chicken-cooked, chicken-fat, chicken-fried, chicken-liver, chicken-roasted",
+    "entity_alias_readable": "Chicken",
+    "entity_alias_synonyms": "Chicken",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Chicken",
+    "natural_source_name": "Fowl",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Fowl",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Chicken"
+    ]
+  },
+  {
+    "entity_id": 745,
+    "category": "meat",
+    "category_readable": "Meat",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Rock ptarmigan",
+    "entity_alias_synonyms": "Ptarmigan, Snow chicken",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Rock_ptarmigan",
+    "natural_source_name": "Lagopus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Lagopus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Snow chicken"
+    ]
+  }
+]

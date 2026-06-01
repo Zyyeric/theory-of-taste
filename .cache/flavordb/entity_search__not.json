@@ -1,0 +1,34 @@
+[
+  {
+    "entity_id": 335,
+    "category": "spice",
+    "category_readable": "Spice",
+    "entity_alias": "marjoram",
+    "entity_alias_basket": "marjoram",
+    "entity_alias_readable": "Marjoram",
+    "entity_alias_synonyms": "Oregano, Sweet Marjoram, Knotted Marjoram, Pot Marjoram",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Marjoram",
+    "natural_source_name": "Origanum Majorana",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Origanum",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Knotted Marjoram"
+    ]
+  },
+  {
+    "entity_id": 550,
+    "category": "fishseafood-fish",
+    "category_readable": "Fish",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Freshwater drum",
+    "entity_alias_synonyms": "Aplodinotus grunniens",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Freshwater_drum",
+    "natural_source_name": "Sciaenidae",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Sciaenidae",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Aplodinotus grunniens"
+    ]
+  }
+]

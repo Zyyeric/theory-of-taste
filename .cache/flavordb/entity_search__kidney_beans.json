@@ -1,0 +1,18 @@
+[
+  {
+    "entity_id": 286,
+    "category": "nutseed-legume",
+    "category_readable": "Legume",
+    "entity_alias": "beans-redkidneybeans",
+    "entity_alias_basket": "beans, beans-heated, beans-redkidneybeans",
+    "entity_alias_readable": "Kidney Beans",
+    "entity_alias_synonyms": "Red Kidney Bean, Common Kidney Bean, Rajma, String Bean, Field Bean, Flageolet Bean, French Bean, Garden Bean, Green Bean, Haricot Bean",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Kidney_bean",
+    "natural_source_name": "Phaseolus Vulgaris",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Phaseolus_vulgaris",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Kidney Beans"
+    ]
+  }
+]

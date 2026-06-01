@@ -1,0 +1,82 @@
+[
+  {
+    "entity_id": 97,
+    "category": "essentialoil",
+    "category_readable": "Essential Oil",
+    "entity_alias": "buchu",
+    "entity_alias_basket": "buchu-oil",
+    "entity_alias_readable": "Buchu",
+    "entity_alias_synonyms": "Boegoe,  Bucco, Bookoo, Diosma",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Agathosma",
+    "natural_source_name": "Agathosma",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Agathosma",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Buchu"
+    ]
+  },
+  {
+    "entity_id": 627,
+    "category": "fishseafood-fish",
+    "category_readable": "Fish",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Chum salmon",
+    "entity_alias_synonyms": "Dog salmon, Keta salmon, Silverbrite salmon",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Chum_salmon",
+    "natural_source_name": "Oncorhynchus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Oncorhynchus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Chum salmon"
+    ]
+  },
+  {
+    "entity_id": 880,
+    "category": "additive",
+    "category_readable": "Additive",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Ketchup",
+    "entity_alias_synonyms": "",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Ketchup",
+    "natural_source_name": "",
+    "natural_source_url": "",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Ketchup"
+    ]
+  },
+  {
+    "entity_id": 970,
+    "category": "fruit-berry",
+    "category_readable": "Berry",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Saskatoon berry",
+    "entity_alias_synonyms": " Saskatoon, Pacific serviceberry, Western serviceberry, Alder-leaf shadbush, Dwarf shadbush, Chuckley pear, Western juneberry",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Amelanchier_alnifolia",
+    "natural_source_name": "Amelanchier",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Amelanchier",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Chuckley pear"
+    ]
+  },
+  {
+    "entity_id": 971,
+    "category": "fruit-berry",
+    "category_readable": "Berry",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Nanking cherry",
+    "entity_alias_synonyms": "Korean cherry, Manchu cherry, Downy cherry, Shanghai cherry, Ando cherry, Mountain cherry, Chinese bush cherry, Chinese dwarf cherry",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Prunus_tomentosa",
+    "natural_source_name": "Prunus cerasus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Prunus_cerasus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Manchu cherry"
+    ]
+  }
+]

@@ -1,0 +1,154 @@
+[
+  {
+    "entity_id": 55,
+    "category": "cerealcrop-cereal",
+    "category_readable": "Cereal",
+    "entity_alias": "rice",
+    "entity_alias_basket": "rice, rice-bran, rice-brown, rice-cooked, rice-scented, rice-scentedcooked, rice-wild",
+    "entity_alias_readable": "Rice",
+    "entity_alias_synonyms": "Rice",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Rice",
+    "natural_source_name": "Oryza Sativa",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Oryza_sativa",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Rice"
+    ]
+  },
+  {
+    "entity_id": 261,
+    "category": "herb",
+    "category_readable": "Herb",
+    "entity_alias": "liquorice",
+    "entity_alias_basket": "liquorice",
+    "entity_alias_readable": "Liqourice",
+    "entity_alias_synonyms": "Licorice",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Liquorice",
+    "natural_source_name": "Glycyrrhiza Glabra",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Liquorice",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Licorice",
+      "Liqourice"
+    ]
+  },
+  {
+    "entity_id": 404,
+    "category": "cerealcrop-cereal",
+    "category_readable": "Cereal",
+    "entity_alias": "ricebasmati",
+    "entity_alias_basket": "rice-basmati",
+    "entity_alias_readable": "Basmati Rice",
+    "entity_alias_synonyms": "Basmati Rice",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Basmati",
+    "natural_source_name": "Oryza",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Oryza",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Basmati Rice"
+    ]
+  },
+  {
+    "entity_id": 458,
+    "category": "nutseed-legume",
+    "category_readable": "Legume",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Climbing bean",
+    "entity_alias_synonyms": "Ricebean, Rice bean",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Vigna_umbellata",
+    "natural_source_name": "Vigna",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Vigna",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Rice bean",
+      "Ricebean"
+    ]
+  },
+  {
+    "entity_id": 470,
+    "category": "cerealcrop-cereal",
+    "category_readable": "Cereal",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Red rice",
+    "entity_alias_synonyms": "Brownbeard rice, Wild rice, Red rice",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Oryza_rufipogon",
+    "natural_source_name": "Oryza",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Oryza",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Wild rice",
+      "Red rice",
+      "Brownbeard rice"
+    ]
+  },
+  {
+    "entity_id": 471,
+    "category": "cerealcrop-cereal",
+    "category_readable": "Cereal",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Annual wild rice",
+    "entity_alias_synonyms": " Canada rice, Indian rice, Water oats",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Zizania_aquatica",
+    "natural_source_name": "Zizania",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Poaceae",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      " Canada rice",
+      "Indian rice",
+      "Annual wild rice"
+    ]
+  },
+  {
+    "entity_id": 670,
+    "category": "cerealcrop-cereal",
+    "category_readable": "Cereal",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Wild rice",
+    "entity_alias_synonyms": "Canada rice, Indian rice, Water oats",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Wild_rice",
+    "natural_source_name": "Zizania",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Zizania",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Wild rice",
+      "Indian rice",
+      "Canada rice"
+    ]
+  },
+  {
+    "entity_id": 917,
+    "category": "dish",
+    "category_readable": "Dish",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Rice cake",
+    "entity_alias_synonyms": "",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Rice_cake",
+    "natural_source_name": "",
+    "natural_source_url": "",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Rice cake"
+    ]
+  },
+  {
+    "entity_id": 934,
+    "category": "bakery",
+    "category_readable": "Bakery",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Rice bread",
+    "entity_alias_synonyms": "Rice bread",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Rice_bread",
+    "natural_source_name": "Poacceae",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Poaceae",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Rice bread"
+    ]
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "entity_id": 86,
+    "category": "dairy",
+    "category_readable": "Dairy",
+    "entity_alias": "dairy-products",
+    "entity_alias_basket": "dairy, dairy-products",
+    "entity_alias_readable": "Dairy Products",
+    "entity_alias_synonyms": "Dairy Products",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Dairy",
+    "natural_source_name": "Water Buffalo",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Water_buffalo",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Dairy Products"
+    ]
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "entity_id": 212,
+    "category": "fruit",
+    "category_readable": "Fruit",
+    "entity_alias": "raisin",
+    "entity_alias_basket": "raisin",
+    "entity_alias_readable": "Raisin",
+    "entity_alias_synonyms": "Dried grape, sultana, Currant",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Raisin",
+    "natural_source_name": "Vitis Vinifera",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Vitis_vinifera",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Dried grape"
+    ]
+  }
+]

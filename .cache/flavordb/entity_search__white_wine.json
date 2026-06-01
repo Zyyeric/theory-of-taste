@@ -1,0 +1,18 @@
+[
+  {
+    "entity_id": 45,
+    "category": "beverage-alcoholic",
+    "category_readable": "Beverage Alcoholic",
+    "entity_alias": "wine-white",
+    "entity_alias_basket": "wine, wine-white",
+    "entity_alias_readable": "White Wine",
+    "entity_alias_synonyms": "White Wine",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/White_wine",
+    "natural_source_name": "Grape ",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Vitis_vinifera",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "White Wine"
+    ]
+  }
+]

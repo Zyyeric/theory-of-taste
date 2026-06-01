@@ -1,0 +1,68 @@
+[
+  {
+    "entity_id": 513,
+    "category": "fishseafood-fish",
+    "category_readable": "Fish",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Northern bluefin tuna",
+    "entity_alias_synonyms": "Northern bluefin tuna, Giant bluefin tuna, Tunny",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Atlantic_bluefin_tuna",
+    "natural_source_name": "Thunnus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Thunnus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Northern bluefin tuna",
+      "Giant bluefin tuna"
+    ]
+  },
+  {
+    "entity_id": 676,
+    "category": "fishseafood-fish",
+    "category_readable": "Fish",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Yellowfin tuna",
+    "entity_alias_synonyms": " ahi",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Yellowfin_tuna",
+    "natural_source_name": "Tuna",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Tuna",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Yellowfin tuna"
+    ]
+  },
+  {
+    "entity_id": 679,
+    "category": "fishseafood-fish",
+    "category_readable": "Fish",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Albacore tuna",
+    "entity_alias_synonyms": " longfin tuna",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Albacore_tuna",
+    "natural_source_name": "Tuna",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Tuna",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      " longfin tuna",
+      "Albacore tuna"
+    ]
+  },
+  {
+    "entity_id": 755,
+    "category": "fishseafood-fish",
+    "category_readable": "Fish",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Common Tuna",
+    "entity_alias_synonyms": "Common Tuna",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Thunnus",
+    "natural_source_name": "Thunnus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Thunnus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Common Tuna"
+    ]
+  }
+]

@@ -1,0 +1,99 @@
+[
+  {
+    "entity_id": 0,
+    "category": "animalproduct",
+    "category_readable": "Animal Product",
+    "entity_alias": "egg",
+    "entity_alias_basket": "egg, egg-boiled, egg-cooked, egg-scrambled",
+    "entity_alias_readable": "Egg",
+    "entity_alias_synonyms": "Egg",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Egg_as_food",
+    "natural_source_name": "Chicken",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Chicken",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Egg"
+    ]
+  },
+  {
+    "entity_id": 78,
+    "category": "dairy",
+    "category_readable": "Dairy",
+    "entity_alias": "cheese-parmesan",
+    "entity_alias_basket": "cheese, cheese-parmesan",
+    "entity_alias_readable": "Parmesan Cheese",
+    "entity_alias_synonyms": "Parmigiano-Reggiano, Parmesan Cheese",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Parmigiano-Reggiano",
+    "natural_source_name": "Cattle",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Cattle",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Parmigiano-Reggiano"
+    ]
+  },
+  {
+    "entity_id": 387,
+    "category": "vegetable",
+    "category_readable": "Vegetable",
+    "entity_alias": "eggplant",
+    "entity_alias_basket": "eggplant",
+    "entity_alias_readable": "Eggplant",
+    "entity_alias_synonyms": "Aubergine, Brinjal",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Eggplant",
+    "natural_source_name": "Solanum",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Solanum",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Eggplant"
+    ]
+  },
+  {
+    "entity_id": 397,
+    "category": "vegetable-fruit",
+    "category_readable": "Vegetable Fruit",
+    "entity_alias": "turkeyberry",
+    "entity_alias_basket": "turkeyberry",
+    "entity_alias_readable": "Turkey Berry",
+    "entity_alias_synonyms": "Solanum Torvum, Prickly Nightshade, Shoo-shoo Bush, Wild Eggplant, Pea Eggplant, Susumber, Kudanekayi, Sundaikkai",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Solanum_torvum",
+    "natural_source_name": "Solanum",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Solanum",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Wild Eggplant",
+      "Pea Eggplant"
+    ]
+  },
+  {
+    "entity_id": 412,
+    "category": "Vegetable",
+    "category_readable": "Vegetable",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Burdock",
+    "entity_alias_synonyms": "Greater burdock, Gob, Edible burdock, Lappa, Beggar's buttons, Thorny burr,  Happy major",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Arctium_lappa",
+    "natural_source_name": "Arcticum",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Arctium",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Beggar's buttons"
+    ]
+  },
+  {
+    "entity_id": 842,
+    "category": "dish",
+    "category_readable": "Dish",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Egg roll",
+    "entity_alias_synonyms": "",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Egg_roll",
+    "natural_source_name": "",
+    "natural_source_url": "",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Egg roll"
+    ]
+  }
+]

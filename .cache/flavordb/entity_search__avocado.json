@@ -1,0 +1,19 @@
+[
+  {
+    "entity_id": 165,
+    "category": "fruit",
+    "category_readable": "Fruit",
+    "entity_alias": "avocado",
+    "entity_alias_basket": "avocado",
+    "entity_alias_readable": "Avocado",
+    "entity_alias_synonyms": "Avocado pear, Alligator pear",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Avocado",
+    "natural_source_name": "Persea",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Persea",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Avocado pear",
+      "Avocado"
+    ]
+  }
+]

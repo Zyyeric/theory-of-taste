@@ -1,0 +1,349 @@
+[
+  {
+    "entity_id": 15,
+    "category": "beverage-alcoholic",
+    "category_readable": "Beverage Alcoholic",
+    "entity_alias": "brandy-blackberry",
+    "entity_alias_basket": "brandy, brandy-blackberry",
+    "entity_alias_readable": "Blackberry Brandy",
+    "entity_alias_synonyms": "Brackberry Brandy",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Fruit_brandy",
+    "natural_source_name": "Blackberry ",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Blackberry",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Blackberry Brandy"
+    ]
+  },
+  {
+    "entity_id": 48,
+    "category": "beverage-caffeinated",
+    "category_readable": "Beverage Caffeinated",
+    "entity_alias": "tea-black",
+    "entity_alias_basket": "tea-black",
+    "entity_alias_readable": "Black Tea",
+    "entity_alias_synonyms": "Black Tea",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Black_tea",
+    "natural_source_name": "Camellia Sinensis",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Camellia_sinensis",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Black Tea"
+    ]
+  },
+  {
+    "entity_id": 174,
+    "category": "fruit",
+    "category_readable": "Fruit",
+    "entity_alias": "currant-black",
+    "entity_alias_basket": "currant, currant-black",
+    "entity_alias_readable": "Black Currant",
+    "entity_alias_synonyms": "Black Currant",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Blackcurrant",
+    "natural_source_name": "Ribes",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Ribes",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Black Currant"
+    ]
+  },
+  {
+    "entity_id": 222,
+    "category": "fruit-berry",
+    "category_readable": "Berry",
+    "entity_alias": "blackberry",
+    "entity_alias_basket": "blackberry, blackberry-cooked, blackberry-heated, blackberry-juice",
+    "entity_alias_readable": "Blackberry",
+    "entity_alias_synonyms": "Blackberry",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Blackberry",
+    "natural_source_name": "Rubus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Rubus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Blackberry"
+    ]
+  },
+  {
+    "entity_id": 225,
+    "category": "fruit-berry",
+    "category_readable": "Berry",
+    "entity_alias": "cherry-choke",
+    "entity_alias_basket": "cherry-choke",
+    "entity_alias_readable": "Bitter Cherry",
+    "entity_alias_synonyms": "Bitter Berry, Virginia Bird Cherry, Western Chokecherry, Black Chokecherry",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Prunus_virginiana",
+    "natural_source_name": "Prunus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Prunus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Black Chokecherry"
+    ]
+  },
+  {
+    "entity_id": 392,
+    "category": "seed",
+    "category_readable": "Seed",
+    "entity_alias": "nigella",
+    "entity_alias_basket": "nigella-seed",
+    "entity_alias_readable": "Nigella Seed",
+    "entity_alias_synonyms": "Black Caraway, Kalonji, Black Cumin, Fennel Flower, Nutmeg Flower, Roman Coriander",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Nigella_sativa",
+    "natural_source_name": "Nigella",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Nigella",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Black Caraway",
+      "Black Cumin"
+    ]
+  },
+  {
+    "entity_id": 422,
+    "category": "fruit-berry",
+    "category_readable": "Berry",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Black crowberry",
+    "entity_alias_synonyms": "Crowberry,\u00a0Black crowberry",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Empetrum_nigrum",
+    "natural_source_name": "Empetrum",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Empetrum",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Crowberry,\u00a0Black crowberry",
+      "Black crowberry"
+    ]
+  },
+  {
+    "entity_id": 425,
+    "category": "fruit-berry",
+    "category_readable": "Berry",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Black huckleberry",
+    "entity_alias_synonyms": "Black huckleberry",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Gaylussacia_baccata",
+    "natural_source_name": "Gaylussacia",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Gaylussacia",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Black huckleberry"
+    ]
+  },
+  {
+    "entity_id": 435,
+    "category": "fruit-berry",
+    "category_readable": "Berry",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Black mulberry",
+    "entity_alias_synonyms": "Black mulberry",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Black_mulberry",
+    "natural_source_name": "Morus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Morus_(plant)",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Black mulberry"
+    ]
+  },
+  {
+    "entity_id": 442,
+    "category": "fruit-berry",
+    "category_readable": "Berry",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Black raspberry",
+    "entity_alias_synonyms": "Wild black raspberry, Black caps, Black cap raspberry, Thimbleberry, Scotch cap",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Rubus_occidentalis",
+    "natural_source_name": "Rubus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Rubus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Black caps",
+      "Black raspberry",
+      "Black cap raspberry",
+      "Wild black raspberry"
+    ]
+  },
+  {
+    "entity_id": 456,
+    "category": "nutseed-legume",
+    "category_readable": "Legume",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Gram bean",
+    "entity_alias_synonyms": "Vigna mungo, Black gram, Urad bean, Mungo bean, Black matpe bean",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Vigna_mungo",
+    "natural_source_name": "Vigna",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Vigna",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Black matpe bean",
+      "Black gram"
+    ]
+  },
+  {
+    "entity_id": 511,
+    "category": "meat",
+    "category_readable": "Meat",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Black bear",
+    "entity_alias_synonyms": "Black bear",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/American_black_bear",
+    "natural_source_name": "Ursus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Ursus_(genus)",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Black bear"
+    ]
+  },
+  {
+    "entity_id": 512,
+    "category": "fishseafood-fish",
+    "category_readable": "Fish",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Alaska blackfish",
+    "entity_alias_synonyms": "Alaska blackfish",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Alaska_blackfish",
+    "natural_source_name": "Dallia",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Dallia",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Alaska blackfish"
+    ]
+  },
+  {
+    "entity_id": 579,
+    "category": "fishseafood-seafood",
+    "category_readable": "Seafood",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Leather chiton",
+    "entity_alias_synonyms": "Black Katy chiton, Black Leather chiton, Black chiton",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Katharina_tunicata",
+    "natural_source_name": "Katharina",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Katharina_(chiton)",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Black Katy chiton",
+      "Black chiton",
+      "Black Leather chiton"
+    ]
+  },
+  {
+    "entity_id": 592,
+    "category": "fishseafood-fish",
+    "category_readable": "Fish",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Striped mullet",
+    "entity_alias_synonyms": " Flathead mullet, striped mullet, Black mullet, Bully mullet, Common mullet, Grey mullet, Sea mullet, Mullet,  Flathead grey mullet",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Flathead_mullet",
+    "natural_source_name": "Mugil",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Mugil",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Black mullet"
+    ]
+  },
+  {
+    "entity_id": 625,
+    "category": "fishseafood-fish",
+    "category_readable": "Fish",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Sablefish",
+    "entity_alias_synonyms": "Sable, Butterfish, Black cod, Blue cod, Bluefish, Candlefish, Coal cod, Coalfish, Beshow, Skilfish) ",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Sablefish",
+    "natural_source_name": "Anoplopomatidae",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Anoplopomatidae",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Black cod"
+    ]
+  },
+  {
+    "entity_id": 685,
+    "category": "nutseed-legume",
+    "category_readable": "Legume",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Black-eyed pea",
+    "entity_alias_synonyms": " Goat pea, Black eyed bean, ",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Black-eyed_pea",
+    "natural_source_name": "Vigna unguiculata",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Cowpea",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Black eyed bean",
+      "Black-eyed pea"
+    ]
+  },
+  {
+    "entity_id": 710,
+    "category": "fungus",
+    "category_readable": "Fungus",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Cloud ear fungus",
+    "entity_alias_synonyms": "Black fungus, black Chinese fungus (or mushroom), Wood ear fungus, Wood fungus, Ear fungus, Tree ear fungus",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Cloud_ear_fungus",
+    "natural_source_name": "Jelly fungus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Jelly_fungus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Black fungus",
+      "black Chinese fungus (or mushroom)"
+    ]
+  },
+  {
+    "entity_id": 747,
+    "category": "plant",
+    "category_readable": "Plant",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Black salsify",
+    "entity_alias_synonyms": "Spanish salsify, Black oyster plant, Serpent root, Viper's herb, Viper's grass, Scorzonera",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Scorzonera_hispanica",
+    "natural_source_name": "Scorzonera",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Scorzonera",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Black salsify",
+      "Black oyster plant"
+    ]
+  },
+  {
+    "entity_id": 829,
+    "category": "meat",
+    "category_readable": "Meat",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Green turtle",
+    "entity_alias_synonyms": "Green turtle, Black turtle, Pacific green turtle",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Green_sea_turtle",
+    "natural_source_name": "Cheloniidae",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Cheloniidae",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Black turtle"
+    ]
+  },
+  {
+    "entity_id": 908,
+    "category": "additive",
+    "category_readable": "Additive",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Molasses",
+    "entity_alias_synonyms": "black treacle",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Molasses",
+    "natural_source_name": "Sugar",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Sugar",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "black treacle"
+    ]
+  }
+]

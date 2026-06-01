@@ -1,0 +1,158 @@
+[
+  {
+    "entity_id": 156,
+    "category": "fishseafood-fish",
+    "category_readable": "Fish",
+    "entity_alias": "salmon",
+    "entity_alias_basket": "salmon, salmon-oil, salmon-smoked",
+    "entity_alias_readable": "Salmon",
+    "entity_alias_synonyms": "Salmon",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Salmon",
+    "natural_source_name": "Ray Finned Fish",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Actinopterygii",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Salmon"
+    ]
+  },
+  {
+    "entity_id": 626,
+    "category": "fishseafood-fish",
+    "category_readable": "Fish",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Pink salmon",
+    "entity_alias_synonyms": "Humpback salmon",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Pink_salmon",
+    "natural_source_name": "Oncorhynchus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Oncorhynchus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Pink salmon",
+      "Humpback salmon"
+    ]
+  },
+  {
+    "entity_id": 627,
+    "category": "fishseafood-fish",
+    "category_readable": "Fish",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Chum salmon",
+    "entity_alias_synonyms": "Dog salmon, Keta salmon, Silverbrite salmon",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Chum_salmon",
+    "natural_source_name": "Oncorhynchus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Oncorhynchus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Dog salmon",
+      "Chum salmon",
+      "Keta salmon",
+      "Silverbrite salmon"
+    ]
+  },
+  {
+    "entity_id": 628,
+    "category": "fishseafood-fish",
+    "category_readable": "Fish",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Coho salmon",
+    "entity_alias_synonyms": " Silver salmon,Silvers",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Coho_salmon",
+    "natural_source_name": "Oncorhynchus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Oncorhynchus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Coho salmon",
+      " Silver salmon,Silvers"
+    ]
+  },
+  {
+    "entity_id": 629,
+    "category": "fishseafood-fish",
+    "category_readable": "Fish",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Sockeye salmon",
+    "entity_alias_synonyms": "Red salmon, Kokanee salmon, Blueback salmon",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Sockeye_salmon",
+    "natural_source_name": "Oncorhynchus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Oncorhynchus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Kokanee salmon",
+      "Red salmon",
+      "Blueback salmon",
+      "Sockeye salmon"
+    ]
+  },
+  {
+    "entity_id": 630,
+    "category": "fishseafood-fish",
+    "category_readable": "Fish",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Chinook salmon",
+    "entity_alias_synonyms": "King salmon, Quinnat salmon, Spring salmon, Tyee salmon",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Chinook_salmon",
+    "natural_source_name": "Oncorhynchus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Oncorhynchus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Chinook salmon",
+      "Spring salmon",
+      "Quinnat salmon",
+      "King salmon",
+      "Tyee salmon"
+    ]
+  },
+  {
+    "entity_id": 631,
+    "category": "fishseafood-fish",
+    "category_readable": "Fish",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Atlantic salmon",
+    "entity_alias_synonyms": "Atlantic salmon",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Atlantic_salmon",
+    "natural_source_name": "Salmo",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Salmo",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Atlantic salmon"
+    ]
+  },
+  {
+    "entity_id": 632,
+    "category": "fruit-berry",
+    "category_readable": "Berry",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Salmonberry",
+    "entity_alias_synonyms": "Salmonberry",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Salmonberry",
+    "natural_source_name": "Rubus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Rubus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Salmonberry"
+    ]
+  },
+  {
+    "entity_id": 662,
+    "category": "fishseafood-fish",
+    "category_readable": "Fish",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Salmonidae",
+    "entity_alias_synonyms": "Salmonidae",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Salmonidae",
+    "natural_source_name": "Salmonidae",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Salmonidae",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Salmonidae"
+    ]
+  }
+]

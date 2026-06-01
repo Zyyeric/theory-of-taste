@@ -1,0 +1,18 @@
+[
+  {
+    "entity_id": 399,
+    "category": "spice",
+    "category_readable": "Spice",
+    "entity_alias": "pepper-whitepepper",
+    "entity_alias_basket": "pepper-whitepepper",
+    "entity_alias_readable": "White Pepper",
+    "entity_alias_synonyms": "White Pepper",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Black_pepper#White_pepper",
+    "natural_source_name": "Piper",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Piper_(plant)",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "White Pepper"
+    ]
+  }
+]

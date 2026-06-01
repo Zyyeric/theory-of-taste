@@ -1,0 +1,18 @@
+[
+  {
+    "entity_id": 145,
+    "category": "fishseafood-seafood",
+    "category_readable": "Seafood",
+    "entity_alias": "shrimp",
+    "entity_alias_basket": "shrimp, shrimp-cooked, shrimp-roasted",
+    "entity_alias_readable": "Shrimp",
+    "entity_alias_synonyms": "Shrimp",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Shrimp",
+    "natural_source_name": "Crustacean",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Crustacean",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Shrimp"
+    ]
+  }
+]

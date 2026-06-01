@@ -1,0 +1,18 @@
+[
+  {
+    "entity_id": 78,
+    "category": "dairy",
+    "category_readable": "Dairy",
+    "entity_alias": "cheese-parmesan",
+    "entity_alias_basket": "cheese, cheese-parmesan",
+    "entity_alias_readable": "Parmesan Cheese",
+    "entity_alias_synonyms": "Parmigiano-Reggiano, Parmesan Cheese",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Parmigiano-Reggiano",
+    "natural_source_name": "Cattle",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Cattle",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Parmesan Cheese"
+    ]
+  }
+]

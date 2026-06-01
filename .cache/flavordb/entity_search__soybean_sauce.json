@@ -1,0 +1,18 @@
+[
+  {
+    "entity_id": 291,
+    "category": "plantderivative",
+    "category_readable": "Plant Derivative",
+    "entity_alias": "soybean-sauce",
+    "entity_alias_basket": "soybean-sauce",
+    "entity_alias_readable": "Soybean Sauce",
+    "entity_alias_synonyms": "Soya sauce",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Soy_sauce",
+    "natural_source_name": "Glycine",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Glycine_(plant)",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Soybean Sauce"
+    ]
+  }
+]

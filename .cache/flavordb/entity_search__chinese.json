@@ -1,0 +1,246 @@
+[
+  {
+    "entity_id": 186,
+    "category": "fruit",
+    "category_readable": "Fruit",
+    "entity_alias": "kiwi",
+    "entity_alias_basket": "kiwifruit",
+    "entity_alias_readable": "Kiwifruit",
+    "entity_alias_synonyms": "Kiwi, Chinese gooseberry",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Kiwifruit",
+    "natural_source_name": "Actinidia",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Actinidia",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Chinese gooseberry"
+    ]
+  },
+  {
+    "entity_id": 188,
+    "category": "fruit",
+    "category_readable": "Fruit",
+    "entity_alias": "loquat",
+    "entity_alias_basket": "loquat",
+    "entity_alias_readable": "Loquat",
+    "entity_alias_synonyms": "Japanese medlar, Pipa, Japanese Plum, Chinese Plum",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Loquat",
+    "natural_source_name": "Eriobotrya",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Eriobotrya",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Chinese Plum"
+    ]
+  },
+  {
+    "entity_id": 211,
+    "category": "fruit",
+    "category_readable": "Fruit",
+    "entity_alias": "quince-chinese",
+    "entity_alias_basket": "quince-chinese",
+    "entity_alias_readable": "Chinese Quince",
+    "entity_alias_synonyms": "Chinese Quince",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Pseudocydonia",
+    "natural_source_name": "Pseudocydonia",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Pseudocydonia",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Chinese Quince"
+    ]
+  },
+  {
+    "entity_id": 325,
+    "category": "spice",
+    "category_readable": "Spice",
+    "entity_alias": "anise-staranise",
+    "entity_alias_basket": "anise-staranise",
+    "entity_alias_readable": "Star Anise",
+    "entity_alias_synonyms": "Star Anise, Staranise, Star Anise Seed, Chinese Star Anise, Badiam",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Illicium_verum",
+    "natural_source_name": "Illicium",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Illicium",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Chinese Star Anise"
+    ]
+  },
+  {
+    "entity_id": 328,
+    "category": "spice",
+    "category_readable": "Spice",
+    "entity_alias": "cassia",
+    "entity_alias_basket": "cassia, cassia-leaf, cassia-oil",
+    "entity_alias_readable": "Cassia",
+    "entity_alias_synonyms": "Chinese Cassia, Chinese Cinnamon",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Cinnamomum_cassia",
+    "natural_source_name": "Cinnamomum",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Cinnamomum",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Chinese Cassia",
+      "Chinese Cinnamon"
+    ]
+  },
+  {
+    "entity_id": 377,
+    "category": "vegetable-gourd",
+    "category_readable": "Gourd",
+    "entity_alias": "ashgourd",
+    "entity_alias_basket": "ashgourd",
+    "entity_alias_readable": "Ashgourd",
+    "entity_alias_synonyms": "Ash Gourd, White Gourd, Tallow Goud, Chinese Preserving Melon",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Winter_melon",
+    "natural_source_name": "Benincasa",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Winter_melon",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Chinese Preserving Melon"
+    ]
+  },
+  {
+    "entity_id": 468,
+    "category": "Vegetable",
+    "category_readable": "Vegetable",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Pepper C. chinense",
+    "entity_alias_synonyms": "Capsicum chinese",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Capsicum_chinense",
+    "natural_source_name": "Capsicum chinense",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Capsicum_chinense",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Capsicum chinese"
+    ]
+  },
+  {
+    "entity_id": 478,
+    "category": "vegetable-cabbage",
+    "category_readable": "Cabbage",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Kai lan",
+    "entity_alias_synonyms": "Chinese broccoli, Chinese kale",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Kai-lan",
+    "natural_source_name": "Brassica oleracea",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Brassica_oleracea",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Chinese kale",
+      "Chinese broccoli"
+    ]
+  },
+  {
+    "entity_id": 534,
+    "category": "nutseed-nut",
+    "category_readable": "Nut",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Chinese chestnut",
+    "entity_alias_synonyms": "Chinese chestnut",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Castanea_mollissima",
+    "natural_source_name": "Castanea",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Chestnut",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Chinese chestnut"
+    ]
+  },
+  {
+    "entity_id": 574,
+    "category": "fruit",
+    "category_readable": "Fruit",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Jujube",
+    "entity_alias_synonyms": "Red date, Chinese date, Korean date, Indian date",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Jujube",
+    "natural_source_name": "Ziziphus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Ziziphus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Chinese date"
+    ]
+  },
+  {
+    "entity_id": 591,
+    "category": "vegetable-tuber",
+    "category_readable": "Vegetable Tuber",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Mountain yam",
+    "entity_alias_synonyms": "Chinese yam, Cinnamon vine",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Chinese_yam",
+    "natural_source_name": "Dioscorea",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Dioscorea",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Chinese yam"
+    ]
+  },
+  {
+    "entity_id": 698,
+    "category": "nutseed-legume",
+    "category_readable": "Legume",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Yardlong bean",
+    "entity_alias_synonyms": "Bora, Bodi, Long-podded cowpea, Asparagus bean, Pea bean, Snake bean, Chinese long bean",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Vigna_unguiculata_subsp._sesquipedalis",
+    "natural_source_name": "Cowpea",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Cowpea",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Chinese long bean"
+    ]
+  },
+  {
+    "entity_id": 710,
+    "category": "fungus",
+    "category_readable": "Fungus",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Cloud ear fungus",
+    "entity_alias_synonyms": "Black fungus, black Chinese fungus (or mushroom), Wood ear fungus, Wood fungus, Ear fungus, Tree ear fungus",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Cloud_ear_fungus",
+    "natural_source_name": "Jelly fungus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Jelly_fungus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "black Chinese fungus (or mushroom)"
+    ]
+  },
+  {
+    "entity_id": 967,
+    "category": "fruit-berry",
+    "category_readable": "Berry",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Chinese bayberry",
+    "entity_alias_synonyms": "Yangmei, Yamamomo, Mountain peach, Chinese bayberry, Japanese bayberry, Red bayberry, Yumberry, Waxberry, Chinese strawberry",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Myrica_rubra",
+    "natural_source_name": "Myrica",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Myrica",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Chinese bayberry",
+      "Chinese strawberry"
+    ]
+  },
+  {
+    "entity_id": 971,
+    "category": "fruit-berry",
+    "category_readable": "Berry",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Nanking cherry",
+    "entity_alias_synonyms": "Korean cherry, Manchu cherry, Downy cherry, Shanghai cherry, Ando cherry, Mountain cherry, Chinese bush cherry, Chinese dwarf cherry",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Prunus_tomentosa",
+    "natural_source_name": "Prunus cerasus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Prunus_cerasus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Chinese bush cherry",
+      "Chinese dwarf cherry"
+    ]
+  }
+]

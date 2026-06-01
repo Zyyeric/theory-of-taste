@@ -1,0 +1,34 @@
+[
+  {
+    "entity_id": 259,
+    "category": "herb",
+    "category_readable": "Herb",
+    "entity_alias": "garlic",
+    "entity_alias_basket": "garlic, garlic-fried, garlic-oil",
+    "entity_alias_readable": "Garlic",
+    "entity_alias_synonyms": "Garlic",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Garlic",
+    "natural_source_name": "Allium",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Allium",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Garlic"
+    ]
+  },
+  {
+    "entity_id": 490,
+    "category": "plant",
+    "category_readable": "Plant",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Abiyuch",
+    "entity_alias_synonyms": " sacred garlic pear, temple plant",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Crateva_religiosa",
+    "natural_source_name": "Crateva",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Crateva",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      " sacred garlic pear"
+    ]
+  }
+]

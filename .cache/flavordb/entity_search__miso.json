@@ -1,0 +1,18 @@
+[
+  {
+    "entity_id": 822,
+    "category": "additive",
+    "category_readable": "Additive",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Miso",
+    "entity_alias_synonyms": "",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Miso",
+    "natural_source_name": "",
+    "natural_source_url": "",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Miso"
+    ]
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "entity_id": 287,
+    "category": "nutseed-legume",
+    "category_readable": "Nut",
+    "entity_alias": "peanut",
+    "entity_alias_basket": "peanut, peanut-roasted",
+    "entity_alias_readable": "Peanut",
+    "entity_alias_synonyms": "Groundnut, Goober",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Peanut",
+    "natural_source_name": "Arachis",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Arachis",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Peanut"
+    ]
+  },
+  {
+    "entity_id": 318,
+    "category": "plantderivative",
+    "category_readable": "Plant Derivative",
+    "entity_alias": "peanut",
+    "entity_alias_basket": "peanut-peanutbutter",
+    "entity_alias_readable": "Peanut Butter",
+    "entity_alias_synonyms": "Peanut Butter",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Peanut_butter",
+    "natural_source_name": "Arachis",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Arachis",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Peanut Butter"
+    ]
+  },
+  {
+    "entity_id": 319,
+    "category": "plantderivative",
+    "category_readable": "Plant Derivative",
+    "entity_alias": "peanut-peanutoil",
+    "entity_alias_basket": "peanut-peanutoil",
+    "entity_alias_readable": "Peanut Oil",
+    "entity_alias_synonyms": "Peanut Oil",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Peanut_oil",
+    "natural_source_name": "Arachis",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Arachis",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Peanut Oil"
+    ]
+  }
+]

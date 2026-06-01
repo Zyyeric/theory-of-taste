@@ -1,0 +1,19 @@
+[
+  {
+    "entity_id": 564,
+    "category": "fruit-berry",
+    "category_readable": "Berry",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Groundcherry",
+    "entity_alias_synonyms": "Inca berry, Cape gooseberry, Poha berries, Golden berries",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Groundcherry",
+    "natural_source_name": "Physalis",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Physalis",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Poha berries",
+      "Golden berries"
+    ]
+  }
+]

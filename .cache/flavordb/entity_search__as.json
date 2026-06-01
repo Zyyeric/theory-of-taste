@@ -1,0 +1,1279 @@
+[
+  {
+    "entity_id": 20,
+    "category": "beverage-alcoholic",
+    "category_readable": "Beverage Alcoholic",
+    "entity_alias": "brandy-plum",
+    "entity_alias_basket": "brandy, brandy-plum",
+    "entity_alias_readable": "Plum Brandy",
+    "entity_alias_synonyms": "Plum Brandy, Slivovitz, Tuica, Ljivovica, Asliwowica, Slivovitza, Schlivowitz, Slivovitsa",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Slivovitz",
+    "natural_source_name": "Damson",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Damson",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Asliwowica"
+    ]
+  },
+  {
+    "entity_id": 21,
+    "category": "beverage-alcoholic",
+    "category_readable": "Beverage Alcoholic",
+    "entity_alias": "brandy-raspberry",
+    "entity_alias_basket": "brandy, brandy-raspberry",
+    "entity_alias_readable": "Raspberry Brandy",
+    "entity_alias_synonyms": "Raspberry Brandy",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Cognac",
+    "natural_source_name": "Rubus Idaeus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Rubus_idaeus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Raspberry Brandy"
+    ]
+  },
+  {
+    "entity_id": 76,
+    "category": "dairy",
+    "category_readable": "Dairy",
+    "entity_alias": "cheese-munster",
+    "entity_alias_basket": "cheese, cheese-munster",
+    "entity_alias_readable": "Munster Cheese",
+    "entity_alias_synonyms": "Menschterkaas",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Munster_cheese",
+    "natural_source_name": "Cattle",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Cattle",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Menschterkaas"
+    ]
+  },
+  {
+    "entity_id": 95,
+    "category": "essentialoil",
+    "category_readable": "Essential Oil",
+    "entity_alias": "achillea",
+    "entity_alias_basket": "achillea",
+    "entity_alias_readable": "Achilleas",
+    "entity_alias_synonyms": "Achillea, Yarrow, Allheal, Bloodwort",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Achillea",
+    "natural_source_name": "Achillea",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Achillea",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Achilleas"
+    ]
+  },
+  {
+    "entity_id": 100,
+    "category": "essentialoil",
+    "category_readable": "Essential Oil",
+    "entity_alias": "cascarilla",
+    "entity_alias_basket": "cascarilla",
+    "entity_alias_readable": "Cascarilla",
+    "entity_alias_synonyms": "Cascarilla",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Croton_eluteria",
+    "natural_source_name": "Croton",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Croton_(plant)",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Cascarilla"
+    ]
+  },
+  {
+    "entity_id": 109,
+    "category": "essentialoil",
+    "category_readable": "Essential Oil",
+    "entity_alias": "grass",
+    "entity_alias_basket": "grass-beard, grass-camel",
+    "entity_alias_readable": "Grass",
+    "entity_alias_synonyms": "Bluestem Grass,\u00c2\u00a0Broomsedge",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Andropogon",
+    "natural_source_name": "Andropogon",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Andropogon",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Bluestem Grass,\u00c2\u00a0Broomsedge",
+      "Grass"
+    ]
+  },
+  {
+    "entity_id": 113,
+    "category": "essentialoil",
+    "category_readable": "Essential Oil",
+    "entity_alias": "grass",
+    "entity_alias_basket": "lemongrass",
+    "entity_alias_readable": "Lemon Grass",
+    "entity_alias_synonyms": "Barbed wire grass, Silky heads, Citronella grass, Fever grass",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Cymbopogon",
+    "natural_source_name": "Cymbopogon Citratus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Cymbopogon_citratus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Citronella grass",
+      "Barbed wire grass",
+      "Fever grass",
+      "Lemon Grass"
+    ]
+  },
+  {
+    "entity_id": 118,
+    "category": "essentialoil",
+    "category_readable": "Essential Oil",
+    "entity_alias": "mastic",
+    "entity_alias_basket": "masticgum-fruitoil, masticgum-leafoil, masticgum-oil",
+    "entity_alias_readable": "Mastic Gum",
+    "entity_alias_synonyms": "Arabic gum, Yemen gum, Tears of chios",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Mastic_(plant_resin)",
+    "natural_source_name": "Pistacia Lentiscus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Pistacia_lentiscus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Mastic Gum"
+    ]
+  },
+  {
+    "entity_id": 129,
+    "category": "essentialoil",
+    "category_readable": "Essential Oil",
+    "entity_alias": "grass",
+    "entity_alias_basket": "sweetgrass",
+    "entity_alias_readable": "Sweet Grass",
+    "entity_alias_synonyms": "Manna grass, Mary's grass, Vanilla grass, Holy grass, Bison grass",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Hierochloe_odorata",
+    "natural_source_name": "Hierochloe Odorata",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Hierochloe_odorata",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Holy grass",
+      "Mary's grass",
+      "Sweet Grass",
+      "Manna grass",
+      "Vanilla grass",
+      "Bison grass"
+    ]
+  },
+  {
+    "entity_id": 131,
+    "category": "essentialoil",
+    "category_readable": "Essential Oil",
+    "entity_alias": "wattle",
+    "entity_alias_basket": "wattle-mimosa, wattle-silver",
+    "entity_alias_readable": "Wattle",
+    "entity_alias_synonyms": "Sweet acacia, Farnese wattle, Dead finish, Mimosa wattle, Mimosa bush, Prickly mimosa bush, Prickly Moses, Needle bush, Sponge wattle, Thorny acacia, Thorny feather wattle, Wild briar, Huisache, Cassie, Cascalotte, Cassic",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Vachellia_farnesiana",
+    "natural_source_name": "Vachellia",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Vachellia",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Cascalotte",
+      "Cassic",
+      "Cassie"
+    ]
+  },
+  {
+    "entity_id": 146,
+    "category": "fishseafood-seafood",
+    "category_readable": "Seafood",
+    "entity_alias": "shrimp-pastedried",
+    "entity_alias_basket": "shrimp-pastedried",
+    "entity_alias_readable": "Trassi",
+    "entity_alias_synonyms": "Trassi",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Shrimp_paste#Terasi",
+    "natural_source_name": "Crustacean",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Crustacean",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Trassi"
+    ]
+  },
+  {
+    "entity_id": 159,
+    "category": "flower",
+    "category_readable": "Flower",
+    "entity_alias": "jasmine",
+    "entity_alias_basket": "jasmine, jasmine-jasmineoil",
+    "entity_alias_readable": "Jasmine",
+    "entity_alias_synonyms": "Jasmine",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Jasmine",
+    "natural_source_name": "Jasminum Officinale",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Jasminum_officinale",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Jasmine"
+    ]
+  },
+  {
+    "entity_id": 169,
+    "category": "fruit",
+    "category_readable": "Fruit",
+    "entity_alias": "byrsonima-crassifolia",
+    "entity_alias_basket": "byrsonima-crassifolia",
+    "entity_alias_readable": "Byrsonima crassifolia",
+    "entity_alias_synonyms": "Changunga, Nanche, Serrette, Savanna Serret, Golden Spoon",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Byrsonima_crassifolia",
+    "natural_source_name": "Byrsonima",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Byrsonima",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Byrsonima crassifolia"
+    ]
+  },
+  {
+    "entity_id": 170,
+    "category": "fruit",
+    "category_readable": "Fruit",
+    "entity_alias": "cashewapple",
+    "entity_alias_basket": "cashewapple",
+    "entity_alias_readable": "Cashew Apple",
+    "entity_alias_synonyms": "Cashew Apple",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Cashew#Cashew_apple",
+    "natural_source_name": "Anacardium",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Anacardium",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Cashew Apple"
+    ]
+  },
+  {
+    "entity_id": 180,
+    "category": "fruit",
+    "category_readable": "Fruit",
+    "entity_alias": "feijoa",
+    "entity_alias_basket": "feijoa",
+    "entity_alias_readable": "Feijoa",
+    "entity_alias_synonyms": "Pineapple Guava, Guavasteen",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Acca_sellowiana",
+    "natural_source_name": "Acca Sellowiana",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Acca_sellowiana",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Guavasteen"
+    ]
+  },
+  {
+    "entity_id": 189,
+    "category": "fruit",
+    "category_readable": "Fruit",
+    "entity_alias": "malayapple",
+    "entity_alias_basket": "malayapple",
+    "entity_alias_readable": "Malay Apple",
+    "entity_alias_synonyms": "Malay rose apple, Mountain apple, Rose apple,  Otaheite apple, Pink satin-ash, Pommerac",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Syzygium_malaccense",
+    "natural_source_name": "Syzygium Malaccense",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Syzygium_malaccense",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Pink satin-ash"
+    ]
+  },
+  {
+    "entity_id": 198,
+    "category": "fruit",
+    "category_readable": "Fruit",
+    "entity_alias": "passionfruit",
+    "entity_alias_basket": "passionfruit, passionfruit-juice, passionfruit-banana, passionfruit-purple, passionfruit-wine",
+    "entity_alias_readable": "Passionfruit",
+    "entity_alias_synonyms": "Passionfruit",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Passiflora_edulis",
+    "natural_source_name": "Passiflora",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Passiflora",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Passionfruit"
+    ]
+  },
+  {
+    "entity_id": 199,
+    "category": "fruit",
+    "category_readable": "Fruit",
+    "entity_alias": "passionfruit-yellow",
+    "entity_alias_basket": "passionfruit-yellow",
+    "entity_alias_readable": "Yellow Passionfruit",
+    "entity_alias_synonyms": "Yellow Passionfruit",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Passiflora_lutea",
+    "natural_source_name": "Passiflora",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Passiflora",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Yellow Passionfruit"
+    ]
+  },
+  {
+    "entity_id": 206,
+    "category": "fruit",
+    "category_readable": "Fruit",
+    "entity_alias": "pineapple",
+    "entity_alias_basket": "pineapple",
+    "entity_alias_readable": "Pineapple",
+    "entity_alias_synonyms": "Ananas",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Pineapple",
+    "natural_source_name": "Ananas",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Ananas",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Ananas"
+    ]
+  },
+  {
+    "entity_id": 213,
+    "category": "fruit",
+    "category_readable": "Fruit",
+    "entity_alias": "roseapple",
+    "entity_alias_basket": "roseapple",
+    "entity_alias_readable": "Roseapple",
+    "entity_alias_synonyms": "Java apple, Semarang rose-apple, Wax jambu, Watery rose apple, Water apple, Bell fruit, Jamb, Java rose apple, Malay rose apple, Malay apple, Mountain apple, Rose apple, Otaheite apple, Pink satin-ash, Pommerac",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Syzygium_samarangense",
+    "natural_source_name": "Syzygium",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Syzygium",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Pink satin-ash"
+    ]
+  },
+  {
+    "entity_id": 233,
+    "category": "fruit-berry",
+    "category_readable": "Berry",
+    "entity_alias": "raspberry",
+    "entity_alias_basket": "raspberry, raspberry-arctic",
+    "entity_alias_readable": "Raspberry",
+    "entity_alias_synonyms": "Raspberry",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Raspberry",
+    "natural_source_name": "Rubus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Rubus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Raspberry"
+    ]
+  },
+  {
+    "entity_id": 250,
+    "category": "herb",
+    "category_readable": "Herb",
+    "entity_alias": "basil",
+    "entity_alias_basket": "basil, basil-oil",
+    "entity_alias_readable": "Basil",
+    "entity_alias_synonyms": "Great Basil",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Basil",
+    "natural_source_name": "Ocimum",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Ocimum",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Basil",
+      "Great Basil"
+    ]
+  },
+  {
+    "entity_id": 288,
+    "category": "nutseed-legume",
+    "category_readable": "Legume",
+    "entity_alias": "peas",
+    "entity_alias_basket": "peas, peas-canned, peas-frozen",
+    "entity_alias_readable": "Peas",
+    "entity_alias_synonyms": "Peas",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Pea",
+    "natural_source_name": "Pisum Sativum",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Pea",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Peas"
+    ]
+  },
+  {
+    "entity_id": 298,
+    "category": "nutseed-seed",
+    "category_readable": "Seed",
+    "entity_alias": "muskmallow",
+    "entity_alias_basket": "muskmallow",
+    "entity_alias_readable": "Muskmallow",
+    "entity_alias_synonyms": "Abelmosk, Ambrette seeds, Annual hibiscus, Bamia Moschata, Galu Gasturi, Muskdana, Musk okra, Musk seeds, Ornamental okra",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Abelmoschus_moschatus",
+    "natural_source_name": "Abelmoschus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Abelmoschus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Galu Gasturi"
+    ]
+  },
+  {
+    "entity_id": 300,
+    "category": "plant",
+    "category_readable": "Plant",
+    "entity_alias": "allium",
+    "entity_alias_basket": "allium, allium-caucas",
+    "entity_alias_readable": "Allium",
+    "entity_alias_synonyms": "Allium, Allium Caucas",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Allium",
+    "natural_source_name": "Allium",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Allium",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Allium Caucas"
+    ]
+  },
+  {
+    "entity_id": 309,
+    "category": "plant",
+    "category_readable": "Plant",
+    "entity_alias": "sassafras",
+    "entity_alias_basket": "sassafras",
+    "entity_alias_readable": "Sassafras",
+    "entity_alias_synonyms": "Sassafras",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Sassafras",
+    "natural_source_name": "Sassafras",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Sassafras",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Sassafras"
+    ]
+  },
+  {
+    "entity_id": 328,
+    "category": "spice",
+    "category_readable": "Spice",
+    "entity_alias": "cassia",
+    "entity_alias_basket": "cassia, cassia-leaf, cassia-oil",
+    "entity_alias_readable": "Cassia",
+    "entity_alias_synonyms": "Chinese Cassia, Chinese Cinnamon",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Cinnamomum_cassia",
+    "natural_source_name": "Cinnamomum",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Cinnamomum",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Chinese Cassia",
+      "Cassia"
+    ]
+  },
+  {
+    "entity_id": 361,
+    "category": "vegetable-cabbage",
+    "category_readable": "Cabbage",
+    "entity_alias": "wasabi",
+    "entity_alias_basket": "wasabi",
+    "entity_alias_readable": "Wasabi",
+    "entity_alias_synonyms": "Wasabi",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Wasabi",
+    "natural_source_name": "Wasabi",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Wasabi",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Wasabi"
+    ]
+  },
+  {
+    "entity_id": 365,
+    "category": "vegetable-gourd",
+    "category_readable": "Gourd",
+    "entity_alias": "gourd",
+    "entity_alias_basket": "chayote",
+    "entity_alias_readable": "Chayote",
+    "entity_alias_synonyms": "Christophine, Cho-Cho, Pipinola, Pear Squash, Vegetable Pear, Choko",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Chayote",
+    "natural_source_name": "Sechium",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Sechium",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Pear Squash"
+    ]
+  },
+  {
+    "entity_id": 371,
+    "category": "vegetable-stem",
+    "category_readable": "Vegetable Stem",
+    "entity_alias": "asparagus",
+    "entity_alias_basket": "asparagus, asparagus-canned, asparagus-cooked",
+    "entity_alias_readable": "Asparagus",
+    "entity_alias_synonyms": "Garden Asparagus",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Asparagus",
+    "natural_source_name": "Asparagus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Asparagus_(genus)",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Asparagus",
+      "Garden Asparagus"
+    ]
+  },
+  {
+    "entity_id": 372,
+    "category": "vegetable-tuber",
+    "category_readable": "Vegetable Tuber",
+    "entity_alias": "cassava",
+    "entity_alias_basket": "cassava",
+    "entity_alias_readable": "Cassava",
+    "entity_alias_synonyms": "Yuca, Manioc, Mandioca, Brazilian Arrowroot",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Cassava",
+    "natural_source_name": "Manihot",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Manihot",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Cassava"
+    ]
+  },
+  {
+    "entity_id": 376,
+    "category": "spice",
+    "category_readable": "Spice",
+    "entity_alias": "asafoetida",
+    "entity_alias_basket": "asafoetida",
+    "entity_alias_readable": "Asafoetida",
+    "entity_alias_synonyms": "Hing, Asant, Asafedity, Kayam, Henjana, Jowani Badian, Ingu, Devil's Dung",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Asafoetida",
+    "natural_source_name": "Ferula",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Ferula",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Asant",
+      "Asafedity",
+      "Asafoetida"
+    ]
+  },
+  {
+    "entity_id": 377,
+    "category": "vegetable-gourd",
+    "category_readable": "Gourd",
+    "entity_alias": "ashgourd",
+    "entity_alias_basket": "ashgourd",
+    "entity_alias_readable": "Ashgourd",
+    "entity_alias_synonyms": "Ash Gourd, White Gourd, Tallow Goud, Chinese Preserving Melon",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Winter_melon",
+    "natural_source_name": "Benincasa",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Winter_melon",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Ashgourd",
+      "Ash Gourd"
+    ]
+  },
+  {
+    "entity_id": 378,
+    "category": "vegetable-gourd",
+    "category_readable": "Gourd",
+    "entity_alias": "bittergourd",
+    "entity_alias_basket": "bittergourd",
+    "entity_alias_readable": "Bittergourd",
+    "entity_alias_synonyms": "Bitter Gourd, Bitter Squash, Balsam Pear, Kugua, Nigauri, Kaipakka, Kakarakaya, Hagala, Pakal, Karela, Kareli, Uchche, Cerasee",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Momordica_charantia",
+    "natural_source_name": "Momordica",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Momordica",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Bitter Squash",
+      "Cerasee"
+    ]
+  },
+  {
+    "entity_id": 379,
+    "category": "vegetable-gourd",
+    "category_readable": "Gourd",
+    "entity_alias": "bottlegourd",
+    "entity_alias_basket": "bottlegourd",
+    "entity_alias_readable": "Bottlegourd",
+    "entity_alias_synonyms": "Bottle Gourd, White-flowered Gourd, Opo Squash, Long Melon, Suzza Melon, New Guinea Bean, Tasmania Bean",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Calabash",
+    "natural_source_name": "Lagenaria",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Lagenaria",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Tasmania Bean",
+      "Opo Squash"
+    ]
+  },
+  {
+    "entity_id": 384,
+    "category": "vegetable",
+    "category_readable": "Vegetable",
+    "entity_alias": "colocasia",
+    "entity_alias_basket": "colocasia",
+    "entity_alias_readable": "Colocasia",
+    "entity_alias_synonyms": "Colocasia",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Colocasia",
+    "natural_source_name": "Araceae",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Araceae",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Colocasia"
+    ]
+  },
+  {
+    "entity_id": 393,
+    "category": "essentialoil",
+    "category_readable": "Essential Oil",
+    "entity_alias": "kewda",
+    "entity_alias_basket": "kewda",
+    "entity_alias_readable": "Kewda",
+    "entity_alias_synonyms": "Screw-pine, Kewda, Pandanus fasicularis",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Pandanus_odorifer",
+    "natural_source_name": "Pandanus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Pandanus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Pandanus fasicularis"
+    ]
+  },
+  {
+    "entity_id": 404,
+    "category": "cerealcrop-cereal",
+    "category_readable": "Cereal",
+    "entity_alias": "ricebasmati",
+    "entity_alias_basket": "rice-basmati",
+    "entity_alias_readable": "Basmati Rice",
+    "entity_alias_synonyms": "Basmati Rice",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Basmati",
+    "natural_source_name": "Oryza",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Oryza",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Basmati Rice"
+    ]
+  },
+  {
+    "entity_id": 411,
+    "category": "nutseed-nut",
+    "category_readable": "Nut",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Cashew nut",
+    "entity_alias_synonyms": "Cashew nut",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Cashew_nut",
+    "natural_source_name": "Anacardium",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Anacardium",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Cashew nut"
+    ]
+  },
+  {
+    "entity_id": 428,
+    "category": "nutseed-legume",
+    "category_readable": "Legume",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Grass pea",
+    "entity_alias_synonyms": "Grass pea, Blue sweet pea, Chickling pea, Chickling vetch, Indian pea, White pea, White vetch",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Lathyrus_sativus",
+    "natural_source_name": "Lathyrus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Lathyrus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Grass pea"
+    ]
+  },
+  {
+    "entity_id": 430,
+    "category": "herb",
+    "category_readable": "Herb",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Garden cress",
+    "entity_alias_synonyms": "Mustard, Cress, Garden pepper cress, Pepperwort, Pepper grass, Poor man's pepper",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Garden_cress",
+    "natural_source_name": "Lepidium",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Lepidium",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Pepper grass"
+    ]
+  },
+  {
+    "entity_id": 431,
+    "category": "herb",
+    "category_readable": "Herb",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Mexican oregano",
+    "entity_alias_synonyms": "Mexican oregano, Redbrush lippia, Or\u00e9gano Cimmaron, Scented lippia, Scented matgrass",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Mexican_oregano",
+    "natural_source_name": "Lippia",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Lippia",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Scented matgrass"
+    ]
+  },
+  {
+    "entity_id": 441,
+    "category": "fruit-berry",
+    "category_readable": "Berry",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Red raspberry",
+    "entity_alias_synonyms": "European raspberry",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Red_raspberry",
+    "natural_source_name": "Rubus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Rubus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "European raspberry",
+      "Red raspberry"
+    ]
+  },
+  {
+    "entity_id": 442,
+    "category": "fruit-berry",
+    "category_readable": "Berry",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Black raspberry",
+    "entity_alias_synonyms": "Wild black raspberry, Black caps, Black cap raspberry, Thimbleberry, Scotch cap",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Rubus_occidentalis",
+    "natural_source_name": "Rubus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Rubus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Black raspberry",
+      "Black cap raspberry",
+      "Wild black raspberry"
+    ]
+  },
+  {
+    "entity_id": 447,
+    "category": "fruit-berry",
+    "category_readable": "Berry",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Rowanberry",
+    "entity_alias_synonyms": "Rowan, mountain-ash, Amur mountain ash, European mountain ash, Quick beam, Quickbeam, Rowan berry",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Rowanberry",
+    "natural_source_name": "Sorbus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Sorbus_aucuparia",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Amur mountain ash",
+      "mountain-ash",
+      "European mountain ash"
+    ]
+  },
+  {
+    "entity_id": 473,
+    "category": "cerealcrop-cereal",
+    "category_readable": "Cereal",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Hard wheat",
+    "entity_alias_synonyms": "Durum wheat, Pasta wheat, Macaroni wheat",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Hard_wheat",
+    "natural_source_name": "Triticum durum",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Durum",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Pasta wheat"
+    ]
+  },
+  {
+    "entity_id": 482,
+    "category": "cerealcrop-cereal",
+    "category_readable": "Cereal",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Breakfast cereal",
+    "entity_alias_synonyms": "Breakfast cereal",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Breakfast_cereal",
+    "natural_source_name": "Wheat",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Wheat",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Breakfast cereal"
+    ]
+  },
+  {
+    "entity_id": 484,
+    "category": "bakery",
+    "category_readable": "Bakery",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Pasta",
+    "entity_alias_synonyms": "Pasta",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Pasta",
+    "natural_source_name": "Durum",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Durum",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Pasta"
+    ]
+  },
+  {
+    "entity_id": 493,
+    "category": "fruit",
+    "category_readable": "Fruit",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Winter squash",
+    "entity_alias_synonyms": "Winter squash",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Winter_squash",
+    "natural_source_name": "Cucurbita",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Cucurbita",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Winter squash"
+    ]
+  },
+  {
+    "entity_id": 495,
+    "category": "fishseafood-fish",
+    "category_readable": "Seafood",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Red king crab",
+    "entity_alias_synonyms": "Paralithodes camtschaticus, Kamchatka crab, Alaskan king crab",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Paralithodes_camtschaticus",
+    "natural_source_name": "King crab",
+    "natural_source_url": "https://en.wikipedia.org/wiki/King_crab",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Alaskan king crab"
+    ]
+  },
+  {
+    "entity_id": 506,
+    "category": "fishseafood-fish",
+    "category_readable": "Fish",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Striped bass",
+    "entity_alias_synonyms": "Atlantic striped bass, Striper, linesider, Rock, Rockfish",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Striped_bass",
+    "natural_source_name": "Morone",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Morone",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Striped bass",
+      "Atlantic striped bass"
+    ]
+  },
+  {
+    "entity_id": 512,
+    "category": "fishseafood-fish",
+    "category_readable": "Fish",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Alaska blackfish",
+    "entity_alias_synonyms": "Alaska blackfish",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Alaska_blackfish",
+    "natural_source_name": "Dallia",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Dallia",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Alaska blackfish"
+    ]
+  },
+  {
+    "entity_id": 515,
+    "category": "meat",
+    "category_readable": "Meat",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Wild boar",
+    "entity_alias_synonyms": "Wild swine, Eurasian wild pig,",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Wild_boar",
+    "natural_source_name": "Sus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Pig",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Eurasian wild pig,"
+    ]
+  },
+  {
+    "entity_id": 521,
+    "category": "meat",
+    "category_readable": "Meat",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Buffalo",
+    "entity_alias_synonyms": "Domestic Asian water buffalo ",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Bubalus_bubalis",
+    "natural_source_name": "Bubalus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Bubalus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Domestic Asian water buffalo "
+    ]
+  },
+  {
+    "entity_id": 526,
+    "category": "fruit",
+    "category_readable": "Fruit",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Butternut squash",
+    "entity_alias_synonyms": "Butternut pumpkin, Gramma",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Butternut_squash",
+    "natural_source_name": "Cucurbita",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Cucurbita",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Butternut squash"
+    ]
+  },
+  {
+    "entity_id": 537,
+    "category": "fishseafood-fish",
+    "category_readable": "Fish",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Nuttall cockle",
+    "entity_alias_synonyms": "Nuttall's cockle,Basket cockle, Heart cockle",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Clinocardium_nuttallii",
+    "natural_source_name": "Clinocardium",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Clinocardium",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Nuttall's cockle,Basket cockle"
+    ]
+  },
+  {
+    "entity_id": 542,
+    "category": "fruit-berry",
+    "category_readable": "Berry",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Squashberry",
+    "entity_alias_synonyms": "Squash Berry, Mooseberry, Pembina, Pimbina",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Squashberry",
+    "natural_source_name": "Viburnum",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Viburnum",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Squashberry",
+      "Squash Berry"
+    ]
+  },
+  {
+    "entity_id": 572,
+    "category": "nutseed-legume",
+    "category_readable": "Nut",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Japanese chestnut",
+    "entity_alias_synonyms": "Korean chestnut, Korean castanea",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Japanese_Chestnut",
+    "natural_source_name": "Castanea",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Chestnut",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Korean castanea"
+    ]
+  },
+  {
+    "entity_id": 606,
+    "category": "fruit",
+    "category_readable": "Fruit",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Common persimmon",
+    "entity_alias_synonyms": "American persimmon, Eastern persimmon, Simmon, Possumwood, Sugar plum",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Common_Persimmon",
+    "natural_source_name": "Diospyros",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Diospyros",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Eastern persimmon"
+    ]
+  },
+  {
+    "entity_id": 607,
+    "category": "meat",
+    "category_readable": "Meat",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Pheasant",
+    "entity_alias_synonyms": "Common pheasant",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Common_pheasant",
+    "natural_source_name": "Phasianus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Phasianus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Pheasant",
+      "Common pheasant"
+    ]
+  },
+  {
+    "entity_id": 658,
+    "category": "herb",
+    "category_readable": "Herb",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Teff",
+    "entity_alias_synonyms": "Williams' lovegrass, Annual bunch grass",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Teff",
+    "natural_source_name": "Eragrostis",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Eragrostis",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Annual bunch grass",
+      "Williams' lovegrass"
+    ]
+  },
+  {
+    "entity_id": 664,
+    "category": "fishseafood-fish",
+    "category_readable": "Fish",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Alaska pollock",
+    "entity_alias_synonyms": "Walleye pollock ",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Alaska_pollock",
+    "natural_source_name": "Gadus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Gadus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Alaska pollock"
+    ]
+  },
+  {
+    "entity_id": 684,
+    "category": "fishseafood-seafood",
+    "category_readable": "Seafood",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Spiny lobster",
+    "entity_alias_synonyms": "Langustas, Langouste, Rock lobsters",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Spiny_lobster",
+    "natural_source_name": "",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Spiny_lobster",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Langustas"
+    ]
+  },
+  {
+    "entity_id": 696,
+    "category": "plant",
+    "category_readable": "Plant",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Alaska wild rhubarb",
+    "entity_alias_synonyms": "Alaska wild rhubarb",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Aconogonon_alaskanum",
+    "natural_source_name": "Aconogonon",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Aconogonon",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Alaska wild rhubarb"
+    ]
+  },
+  {
+    "entity_id": 698,
+    "category": "nutseed-legume",
+    "category_readable": "Legume",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Yardlong bean",
+    "entity_alias_synonyms": "Bora, Bodi, Long-podded cowpea, Asparagus bean, Pea bean, Snake bean, Chinese long bean",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Vigna_unguiculata_subsp._sesquipedalis",
+    "natural_source_name": "Cowpea",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Cowpea",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Asparagus bean"
+    ]
+  },
+  {
+    "entity_id": 715,
+    "category": "vegetable-gourd",
+    "category_readable": "Gourd",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Tinda",
+    "entity_alias_synonyms": "Indian squash, Round melon, Indian round gourd, Apple gourd, Indian baby pumpkin",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Tinda",
+    "natural_source_name": "Cucurbitaceae",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Cucurbitaceae",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Indian squash"
+    ]
+  },
+  {
+    "entity_id": 747,
+    "category": "plant",
+    "category_readable": "Plant",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Black salsify",
+    "entity_alias_synonyms": "Spanish salsify, Black oyster plant, Serpent root, Viper's herb, Viper's grass, Scorzonera",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Scorzonera_hispanica",
+    "natural_source_name": "Scorzonera",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Scorzonera",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Viper's grass"
+    ]
+  },
+  {
+    "entity_id": 772,
+    "category": "dish",
+    "category_readable": "Dish",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Pastry",
+    "entity_alias_synonyms": "",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Pastry",
+    "natural_source_name": "",
+    "natural_source_url": "",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Pastry"
+    ]
+  },
+  {
+    "entity_id": 789,
+    "category": "additive",
+    "category_readable": "Additive",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Casein",
+    "entity_alias_synonyms": "",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Casein",
+    "natural_source_name": "",
+    "natural_source_url": "",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Casein"
+    ]
+  },
+  {
+    "entity_id": 855,
+    "category": "dish",
+    "category_readable": "Dish",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Lasagna",
+    "entity_alias_synonyms": "",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Lasagna",
+    "natural_source_name": "",
+    "natural_source_url": "",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Lasagna"
+    ]
+  },
+  {
+    "entity_id": 881,
+    "category": "dish",
+    "category_readable": "Dish",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Breakfast sandwich",
+    "entity_alias_synonyms": "",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Breakfast_sandwich",
+    "natural_source_name": "",
+    "natural_source_url": "",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Breakfast sandwich"
+    ]
+  },
+  {
+    "entity_id": 895,
+    "category": "plant",
+    "category_readable": "Plant",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Babassu palm",
+    "entity_alias_synonyms": " Baba\u00e7u, Cusi",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Attalea_speciosa",
+    "natural_source_name": "Attalea (palm)",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Attalea_(palm)",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Babassu palm"
+    ]
+  },
+  {
+    "entity_id": 908,
+    "category": "additive",
+    "category_readable": "Additive",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Molasses",
+    "entity_alias_synonyms": "black treacle",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Molasses",
+    "natural_source_name": "Sugar",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Sugar",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Molasses"
+    ]
+  },
+  {
+    "entity_id": 914,
+    "category": "dish",
+    "category_readable": "Dish",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Other pasta dish",
+    "entity_alias_synonyms": "",
+    "entity_alias_url": "",
+    "natural_source_name": "",
+    "natural_source_url": "",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Other pasta dish"
+    ]
+  },
+  {
+    "entity_id": 915,
+    "category": "dish",
+    "category_readable": "Dish",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Succotash",
+    "entity_alias_synonyms": "",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Succotash",
+    "natural_source_name": "",
+    "natural_source_url": "",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Succotash"
+    ]
+  },
+  {
+    "entity_id": 928,
+    "category": "bakery",
+    "category_readable": "Bakery",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "French toast",
+    "entity_alias_synonyms": "French toast",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/French_toast",
+    "natural_source_name": "Poacceae",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Poaceae",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "French toast"
+    ]
+  },
+  {
+    "entity_id": 950,
+    "category": "fishseafood-seafood",
+    "category_readable": "Seafood",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Ascidians",
+    "entity_alias_synonyms": "Ascidians, Sea squirts",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Ascidiacea",
+    "natural_source_name": "Tunicate",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Tunicate",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Ascidians"
+    ]
+  },
+  {
+    "entity_id": 970,
+    "category": "fruit-berry",
+    "category_readable": "Berry",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Saskatoon berry",
+    "entity_alias_synonyms": " Saskatoon, Pacific serviceberry, Western serviceberry, Alder-leaf shadbush, Dwarf shadbush, Chuckley pear, Western juneberry",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Amelanchier_alnifolia",
+    "natural_source_name": "Amelanchier",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Amelanchier",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Saskatoon berry",
+      " Saskatoon"
+    ]
+  }
+]

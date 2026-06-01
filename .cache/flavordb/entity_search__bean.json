@@ -1,0 +1,419 @@
+[
+  {
+    "entity_id": 284,
+    "category": "nutseed-legume",
+    "category_readable": "Legume",
+    "entity_alias": "beans",
+    "entity_alias_basket": "beans, beans-heated",
+    "entity_alias_readable": "Beans",
+    "entity_alias_synonyms": "Beans",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Bean",
+    "natural_source_name": "Fabaceae",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Fabaceae",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Beans"
+    ]
+  },
+  {
+    "entity_id": 285,
+    "category": "nutseed-legume",
+    "category_readable": "Legume",
+    "entity_alias": "beans-limabeans",
+    "entity_alias_basket": "beans, beans-heated, beans-limabeans",
+    "entity_alias_readable": "Lima Beans",
+    "entity_alias_synonyms": "Lima Bean, Butter Bean, Sieva Bean",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Phaseolus_lunatus",
+    "natural_source_name": "Phaseolus Lunatus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Phaseolus_lunatus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Lima Bean",
+      "Sieva Bean",
+      "Lima Beans",
+      "Butter Bean"
+    ]
+  },
+  {
+    "entity_id": 286,
+    "category": "nutseed-legume",
+    "category_readable": "Legume",
+    "entity_alias": "beans-redkidneybeans",
+    "entity_alias_basket": "beans, beans-heated, beans-redkidneybeans",
+    "entity_alias_readable": "Kidney Beans",
+    "entity_alias_synonyms": "Red Kidney Bean, Common Kidney Bean, Rajma, String Bean, Field Bean, Flageolet Bean, French Bean, Garden Bean, Green Bean, Haricot Bean",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Kidney_bean",
+    "natural_source_name": "Phaseolus Vulgaris",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Phaseolus_vulgaris",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Kidney Beans",
+      "Field Bean",
+      "French Bean",
+      "Haricot Bean",
+      "Common Kidney Bean",
+      "Flageolet Bean",
+      "Red Kidney Bean",
+      "String Bean",
+      "Green Bean",
+      "Garden Bean"
+    ]
+  },
+  {
+    "entity_id": 289,
+    "category": "nutseed-legume",
+    "category_readable": "Legume",
+    "entity_alias": "soybean",
+    "entity_alias_basket": "soybean, soybean-douchi, soybean-heated, soybean-products",
+    "entity_alias_readable": "Soybean",
+    "entity_alias_synonyms": "Soya bean ",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Soybean",
+    "natural_source_name": "Glycine",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Glycine_(plant)",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Soya bean ",
+      "Soybean"
+    ]
+  },
+  {
+    "entity_id": 290,
+    "category": "nutseed-legume",
+    "category_readable": "Legume",
+    "entity_alias": "soybean-oil",
+    "entity_alias_basket": "soybean-oil",
+    "entity_alias_readable": "Soybean Oil",
+    "entity_alias_synonyms": "Soya bean Oil",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Soybean",
+    "natural_source_name": "Glycine",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Glycine_(plant)",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Soybean Oil",
+      "Soya bean Oil"
+    ]
+  },
+  {
+    "entity_id": 291,
+    "category": "plantderivative",
+    "category_readable": "Plant Derivative",
+    "entity_alias": "soybean-sauce",
+    "entity_alias_basket": "soybean-sauce",
+    "entity_alias_readable": "Soybean Sauce",
+    "entity_alias_synonyms": "Soya sauce",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Soy_sauce",
+    "natural_source_name": "Glycine",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Glycine_(plant)",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Soybean Sauce"
+    ]
+  },
+  {
+    "entity_id": 342,
+    "category": "vegetable",
+    "category_readable": "Vegetable",
+    "entity_alias": "beans-greenbeans",
+    "entity_alias_basket": "beans, beans-heated, beans-greenbeans",
+    "entity_alias_readable": "Green Beans",
+    "entity_alias_synonyms": "French Beans, String Beans, Snap Beans",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Green_bean",
+    "natural_source_name": "Phaseolus Vulgaris",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Phaseolus_vulgaris",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "French Beans",
+      "String Beans",
+      "Green Beans",
+      "Snap Beans"
+    ]
+  },
+  {
+    "entity_id": 379,
+    "category": "vegetable-gourd",
+    "category_readable": "Gourd",
+    "entity_alias": "bottlegourd",
+    "entity_alias_basket": "bottlegourd",
+    "entity_alias_readable": "Bottlegourd",
+    "entity_alias_synonyms": "Bottle Gourd, White-flowered Gourd, Opo Squash, Long Melon, Suzza Melon, New Guinea Bean, Tasmania Bean",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Calabash",
+    "natural_source_name": "Lagenaria",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Lagenaria",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "New Guinea Bean",
+      "Tasmania Bean"
+    ]
+  },
+  {
+    "entity_id": 401,
+    "category": "nutseed-legume",
+    "category_readable": "Legume",
+    "entity_alias": "beans",
+    "entity_alias_basket": "beans-clusterbean",
+    "entity_alias_readable": "Cluster Bean",
+    "entity_alias_synonyms": "Guar, Gavar Bean, Guwar Bean, Guvar Bean",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Guar",
+    "natural_source_name": "Cyamopsis",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Cyamopsis",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Gavar Bean",
+      "Guwar Bean",
+      "Guvar Bean",
+      "Cluster Bean"
+    ]
+  },
+  {
+    "entity_id": 403,
+    "category": "nutseed-legume",
+    "category_readable": "Legume",
+    "entity_alias": "pigeonpea",
+    "entity_alias_basket": "peas-pigeonpea",
+    "entity_alias_readable": "Pigeon Pea",
+    "entity_alias_synonyms": "No-eye Pea, Tropical Green Pea, Arhar, Red Gram, Gandule Bean",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Pigeon_pea",
+    "natural_source_name": "Cajanus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Cajanus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Gandule Bean"
+    ]
+  },
+  {
+    "entity_id": 417,
+    "category": "nutseed-legume",
+    "category_readable": "Legume",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Chickpea",
+    "entity_alias_synonyms": "Bengal gram, Garbanzo,  Garbanzo bean, Egyptian pea.",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Chickpea",
+    "natural_source_name": "Cicer",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Cicer",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      " Garbanzo bean"
+    ]
+  },
+  {
+    "entity_id": 438,
+    "category": "nutseed-legume",
+    "category_readable": "Legume",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Scarlet bean",
+    "entity_alias_synonyms": "Runner bean, Scarlet runner bean,  Multiflora bean",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Phaseolus_coccineus",
+    "natural_source_name": "Phaseolus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Phaseolus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Runner bean",
+      "Scarlet runner bean",
+      " Multiflora bean",
+      "Scarlet bean"
+    ]
+  },
+  {
+    "entity_id": 455,
+    "category": "nutseed-legume",
+    "category_readable": "Legume",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Adzuki bean",
+    "entity_alias_synonyms": "azuki, aduki, Red mung bean",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Azuki_bean",
+    "natural_source_name": "Vigna",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Vigna",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Red mung bean",
+      "Adzuki bean"
+    ]
+  },
+  {
+    "entity_id": 456,
+    "category": "nutseed-legume",
+    "category_readable": "Legume",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Gram bean",
+    "entity_alias_synonyms": "Vigna mungo, Black gram, Urad bean, Mungo bean, Black matpe bean",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Vigna_mungo",
+    "natural_source_name": "Vigna",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Vigna",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Urad bean",
+      "Black matpe bean",
+      "Gram bean",
+      "Mungo bean"
+    ]
+  },
+  {
+    "entity_id": 457,
+    "category": "nutseed-legume",
+    "category_readable": "Legume",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Mung bean",
+    "entity_alias_synonyms": "Moong bean, Green gram, Mung",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Mung_bean",
+    "natural_source_name": "Vigna",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Vigna",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Moong bean",
+      "Mung bean"
+    ]
+  },
+  {
+    "entity_id": 458,
+    "category": "nutseed-legume",
+    "category_readable": "Legume",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Climbing bean",
+    "entity_alias_synonyms": "Ricebean, Rice bean",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Vigna_umbellata",
+    "natural_source_name": "Vigna",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Vigna",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Climbing bean",
+      "Rice bean",
+      "Ricebean"
+    ]
+  },
+  {
+    "entity_id": 530,
+    "category": "plant",
+    "category_readable": "Plant",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Carob",
+    "entity_alias_synonyms": " St John's bread, Locust bean, Locust tree",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Carob",
+    "natural_source_name": "Ceratonia",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Ceratonia",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Locust bean"
+    ]
+  },
+  {
+    "entity_id": 569,
+    "category": "nutseed-legume",
+    "category_readable": "Legume",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Hyacinth bean",
+    "entity_alias_synonyms": "Hyacinth bean, Lablab-bean, Bonavist bean, Dolichos bean, Seim bean, Lablab bean, Egyptian kidney bean, Indian bean, Bataw, Australian pea",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Lablab_purpureus",
+    "natural_source_name": "Lablab",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Lablab",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Seim bean",
+      "Egyptian kidney bean",
+      "Lablab bean",
+      "Lablab-bean",
+      "Dolichos bean",
+      "Bonavist bean",
+      "Hyacinth bean",
+      "Indian bean"
+    ]
+  },
+  {
+    "entity_id": 590,
+    "category": "nutseed-legume",
+    "category_readable": "Legume",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Moth bean",
+    "entity_alias_synonyms": " Mat bean, Matki, Turkish gram, Dew bean.",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Moth_bean",
+    "natural_source_name": "Vigna",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Vigna",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      " Mat bean",
+      "Moth bean",
+      "Dew bean."
+    ]
+  },
+  {
+    "entity_id": 672,
+    "category": "nutseed-legume",
+    "category_readable": "Legume",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Winged bean",
+    "entity_alias_synonyms": "Goa bean, Four-angled bean, Four-cornered bean, Manila bean, Dragon bean",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Winged_bean",
+    "natural_source_name": "Psophocarpus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Psophocarpus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Goa bean",
+      "Manila bean",
+      "Four-cornered bean",
+      "Winged bean",
+      "Dragon bean",
+      "Four-angled bean"
+    ]
+  },
+  {
+    "entity_id": 674,
+    "category": "vegetable-tuber",
+    "category_readable": "Vegetable Tuber",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Jicama",
+    "entity_alias_synonyms": "Mexican yam bean, Mexican turnip",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Jicama",
+    "natural_source_name": "Pachyrhizus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Pachyrhizus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Mexican yam bean"
+    ]
+  },
+  {
+    "entity_id": 685,
+    "category": "nutseed-legume",
+    "category_readable": "Legume",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Black-eyed pea",
+    "entity_alias_synonyms": " Goat pea, Black eyed bean, ",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Black-eyed_pea",
+    "natural_source_name": "Vigna unguiculata",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Cowpea",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Black eyed bean"
+    ]
+  },
+  {
+    "entity_id": 698,
+    "category": "nutseed-legume",
+    "category_readable": "Legume",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Yardlong bean",
+    "entity_alias_synonyms": "Bora, Bodi, Long-podded cowpea, Asparagus bean, Pea bean, Snake bean, Chinese long bean",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Vigna_unguiculata_subsp._sesquipedalis",
+    "natural_source_name": "Cowpea",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Cowpea",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Asparagus bean",
+      "Snake bean",
+      "Yardlong bean",
+      "Pea bean",
+      "Chinese long bean"
+    ]
+  }
+]

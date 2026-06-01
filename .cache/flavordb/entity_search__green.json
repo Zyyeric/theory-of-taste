@@ -1,0 +1,231 @@
+[
+  {
+    "entity_id": 49,
+    "category": "beverage-caffeinated",
+    "category_readable": "Beverage Caffeinated",
+    "entity_alias": "tea-green",
+    "entity_alias_basket": "tea-green",
+    "entity_alias_readable": "Green Tea",
+    "entity_alias_synonyms": "Green Tea",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Green_tea",
+    "natural_source_name": "Camellia Sinensis",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Camellia_sinensis",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Green Tea"
+    ]
+  },
+  {
+    "entity_id": 286,
+    "category": "nutseed-legume",
+    "category_readable": "Legume",
+    "entity_alias": "beans-redkidneybeans",
+    "entity_alias_basket": "beans, beans-heated, beans-redkidneybeans",
+    "entity_alias_readable": "Kidney Beans",
+    "entity_alias_synonyms": "Red Kidney Bean, Common Kidney Bean, Rajma, String Bean, Field Bean, Flageolet Bean, French Bean, Garden Bean, Green Bean, Haricot Bean",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Kidney_bean",
+    "natural_source_name": "Phaseolus Vulgaris",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Phaseolus_vulgaris",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Green Bean"
+    ]
+  },
+  {
+    "entity_id": 342,
+    "category": "vegetable",
+    "category_readable": "Vegetable",
+    "entity_alias": "beans-greenbeans",
+    "entity_alias_basket": "beans, beans-heated, beans-greenbeans",
+    "entity_alias_readable": "Green Beans",
+    "entity_alias_synonyms": "French Beans, String Beans, Snap Beans",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Green_bean",
+    "natural_source_name": "Phaseolus Vulgaris",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Phaseolus_vulgaris",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Green Beans"
+    ]
+  },
+  {
+    "entity_id": 403,
+    "category": "nutseed-legume",
+    "category_readable": "Legume",
+    "entity_alias": "pigeonpea",
+    "entity_alias_basket": "peas-pigeonpea",
+    "entity_alias_readable": "Pigeon Pea",
+    "entity_alias_synonyms": "No-eye Pea, Tropical Green Pea, Arhar, Red Gram, Gandule Bean",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Pigeon_pea",
+    "natural_source_name": "Cajanus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Cajanus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Tropical Green Pea"
+    ]
+  },
+  {
+    "entity_id": 424,
+    "category": "cerealcrop-cereal",
+    "category_readable": "Cereal",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Tartary buckwheat",
+    "entity_alias_synonyms": "Duckwheat, India buckwheat, India wheat, Green buckwheat, Ku qiao, Bitter buckwheat",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Fagopyrum_tataricum",
+    "natural_source_name": "Fagopyrum",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Fagopyrum",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Green buckwheat"
+    ]
+  },
+  {
+    "entity_id": 457,
+    "category": "nutseed-legume",
+    "category_readable": "Legume",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Mung bean",
+    "entity_alias_synonyms": "Moong bean, Green gram, Mung",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Mung_bean",
+    "natural_source_name": "Vigna",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Vigna",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Green gram"
+    ]
+  },
+  {
+    "entity_id": 472,
+    "category": "vegetable",
+    "category_readable": "Vegetable",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Welsh onion",
+    "entity_alias_synonyms": "Bunching onion, Long green onion, Japanese bunching onion, Scallion, Spring onion, Welsh onion",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Welsh_onion",
+    "natural_source_name": "Allium fistulosum",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Allium_fistulosum",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Long green onion"
+    ]
+  },
+  {
+    "entity_id": 516,
+    "category": "fishseafood-fish",
+    "category_readable": "Fish",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Bowhead whale",
+    "entity_alias_synonyms": " Greenland right whale, Arctic whale, Steeple-top, Polar whale, Russian whale",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Bowhead_whale",
+    "natural_source_name": "Balaena",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Balaena",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      " Greenland right whale"
+    ]
+  },
+  {
+    "entity_id": 535,
+    "category": "flower",
+    "category_readable": "Flower",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Garland chrysanthemum",
+    "entity_alias_synonyms": "Chrysanthemum greens, Edible chrysanthemum, Crowndaisy chrysanthemum, Chop suey green, Crown daisy, Japanese green.",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Garland_chrysanthemum",
+    "natural_source_name": "Glebionis",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Glebionis",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Chop suey green",
+      "Chrysanthemum greens",
+      "Japanese green."
+    ]
+  },
+  {
+    "entity_id": 563,
+    "category": "fishseafood-fish",
+    "category_readable": "Fish",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Greenland halibut",
+    "entity_alias_synonyms": "Greenland turbot,  Greenland halibut",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Greenland_halibut",
+    "natural_source_name": "Reinhardtius",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Greenland_halibut",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      " Greenland halibut",
+      "Greenland turbot",
+      "Greenland halibut"
+    ]
+  },
+  {
+    "entity_id": 594,
+    "category": "vegetable",
+    "category_readable": "Vegetable",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "New Zealand spinach",
+    "entity_alias_synonyms": "Botany Bay spinach, Cook's cabbage, k\u014dkihi, Sea spinach, Tetragon, Warrigal greens and Warrigal cabbage",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Tetragonia_tetragonioides",
+    "natural_source_name": "Tetragonia",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Tetragonia",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Warrigal greens and Warrigal cabbage"
+    ]
+  },
+  {
+    "entity_id": 829,
+    "category": "meat",
+    "category_readable": "Meat",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Green turtle",
+    "entity_alias_synonyms": "Green turtle, Black turtle, Pacific green turtle",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Green_sea_turtle",
+    "natural_source_name": "Cheloniidae",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Cheloniidae",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Pacific green turtle",
+      "Green turtle"
+    ]
+  },
+  {
+    "entity_id": 939,
+    "category": "beverage",
+    "category_readable": "Beverage",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Greenthread tea",
+    "entity_alias_synonyms": "",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Thelesperma",
+    "natural_source_name": "",
+    "natural_source_url": "",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Greenthread tea"
+    ]
+  },
+  {
+    "entity_id": 968,
+    "category": "vegetable",
+    "category_readable": "Vegetable",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Green zucchini",
+    "entity_alias_synonyms": "Courgette",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Zucchini",
+    "natural_source_name": "Cucurbita_pepo",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Cucurbita_pepo",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Green zucchini"
+    ]
+  }
+]

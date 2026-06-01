@@ -1,0 +1,19 @@
+[project]
+name = "theory-of-taste"
+version = "0.1.0"
+description = "Multi-agent recipe generation pipeline with Whole Foods inventory and flavor validation."
+requires-python = ">=3.11"
+dependencies = [
+  "openai>=1.109.0,<2",
+  "playwright>=1.58,<2",
+]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.unittest]
+start-directory = "tests"

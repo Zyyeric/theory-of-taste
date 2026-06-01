@@ -1,0 +1,52 @@
+[
+  {
+    "entity_id": 246,
+    "category": "fungus",
+    "category_readable": "Fungus",
+    "entity_alias": "mushroom",
+    "entity_alias_basket": "mushroom",
+    "entity_alias_readable": "Mushroom",
+    "entity_alias_synonyms": "Mushroom",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Mushroom",
+    "natural_source_name": "Agaricus Bisporus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Agaricus_bisporus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Mushroom"
+    ]
+  },
+  {
+    "entity_id": 709,
+    "category": "fungus",
+    "category_readable": "Fungus",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Oyster mushroom",
+    "entity_alias_synonyms": "Abalone mushrooms , Tree mushrooms",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Oyster_mushroom",
+    "natural_source_name": "Pleurotaceae",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Pleurotaceae",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "Tree mushrooms",
+      "Abalone mushrooms ",
+      "Oyster mushroom"
+    ]
+  },
+  {
+    "entity_id": 710,
+    "category": "fungus",
+    "category_readable": "Fungus",
+    "entity_alias": "",
+    "entity_alias_basket": "",
+    "entity_alias_readable": "Cloud ear fungus",
+    "entity_alias_synonyms": "Black fungus, black Chinese fungus (or mushroom), Wood ear fungus, Wood fungus, Ear fungus, Tree ear fungus",
+    "entity_alias_url": "https://en.wikipedia.org/wiki/Cloud_ear_fungus",
+    "natural_source_name": "Jelly fungus",
+    "natural_source_url": "https://en.wikipedia.org/wiki/Jelly_fungus",
+    "entity_flavor_profile_union": null,
+    "matched_term": [
+      "black Chinese fungus (or mushroom)"
+    ]
+  }
+]
